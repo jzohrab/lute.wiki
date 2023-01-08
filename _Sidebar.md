@@ -17,4 +17,4 @@
 
 # Niche tech docs
 
-* [Migrating public/media/images to public/userimages]
+* [Migrating public/media/images to public/userimages](https://github.com/jzohrab/lute/wiki/technotes/migrate-images)
