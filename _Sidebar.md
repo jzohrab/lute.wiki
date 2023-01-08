@@ -13,7 +13,7 @@
 
 # Upgrading
 
-* todo
+* [Upgrading Lute](https://github.com/jzohrab/lute/wiki/Upgrading-Lute)
 
 # Niche tech docs
 
