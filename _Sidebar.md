@@ -1,6 +1,6 @@
 # Introduction
 
-* todo
+* [Home](https://github.com/jzohrab/lute/wiki)
 
 # Installation
 
