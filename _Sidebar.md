@@ -17,4 +17,4 @@
 
 # Niche tech docs
 
-* [Migrating to userimages](https://github.com/jzohrab/lute/wiki/technotes/migrate-images)
+* [Migrating to userimages](https://github.com/jzohrab/lute/wiki/technote-migrate-images)
