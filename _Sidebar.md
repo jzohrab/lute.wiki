@@ -4,7 +4,7 @@
 
 # Installation
 
-* [[https://github.com/jzohrab/lute/wiki/Troubleshooting-Installation]]
+* [[https://github.com/jzohrab/lute/wiki/Troubleshooting-Installation|Troubleshooting]]
 
 # Troubleshooting
 
