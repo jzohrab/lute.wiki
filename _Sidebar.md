@@ -14,3 +14,7 @@
 # Upgrading
 
 * todo
+
+# Niche tech docs
+
+* [Migrating public/media/images to public/userimages]
