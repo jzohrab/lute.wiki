@@ -1,4 +1,4 @@
-Upgrading Lute
+# Upgrading Lute
 
 ## For users, the easy way
 
@@ -57,3 +57,13 @@ The same idea is likely possible on Windows, but I don't have a Win machine to t
 ## For developers
 
 If you set up Lute via `git clone`, pull the changes as usual (pull, fetch and merge, however you usually do it).
+
+# Clearing cache after the upgrade
+
+Lute may misbehave after you upgrade, so after you upgrade it's a good idea to clear the cache:
+
+Open up a Terminal window in your Lute root folder, and runn the following:
+
+```
+php composer.phar dev:nukecache
+```
