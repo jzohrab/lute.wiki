@@ -6,6 +6,15 @@
 
 * [Troubleshooting](https://github.com/jzohrab/lute/wiki/Troubleshooting-Installation)
 
+# Usage
+
+* [Language setup](https://github.com/jzohrab/lute/wiki/Language-Setup): Setting up a new language
+* [Japanese support](https://github.com/jzohrab/lute/wiki/Japanese-Support): Setting up Japanese support
+* [Reading](https://github.com/jzohrab/lute/wiki/Reading): Notes about reading (copied from the tutorial)
+* [Links](https://github.com/jzohrab/lute/wiki/Links): Links to various posts about LWT and the method of "learning with texts"
+* [Key bindings](https://github.com/jzohrab/lute/wiki/Keybindings): Key bindings while reading
+* [Customizing styles](https://github.com/jzohrab/lute/wiki/Customizing-Styles): Primitive styling/theme support
+
 # Troubleshooting
 
 * [500 internal server error](https://github.com/jzohrab/lute/wiki/500-Internal-Server-Error)
