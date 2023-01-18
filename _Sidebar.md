@@ -23,6 +23,7 @@
 # Upgrading
 
 * [Upgrading Lute](https://github.com/jzohrab/lute/wiki/Upgrading-Lute)
+* [Upgrading from v1.0.3 or earlier](https://github.com/jzohrab/lute/wiki/Upgrading-from-v1.0.3-or-earlier)
 
 # Niche tech docs
 
