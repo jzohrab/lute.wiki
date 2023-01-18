@@ -8,12 +8,12 @@
 
 # Usage
 
-* [Language setup](https://github.com/jzohrab/lute/wiki/Language-Setup): Setting up a new language
-* [Japanese support](https://github.com/jzohrab/lute/wiki/Japanese-Support): Setting up Japanese support
-* [Reading](https://github.com/jzohrab/lute/wiki/Reading): Notes about reading (copied from the tutorial)
-* [Links](https://github.com/jzohrab/lute/wiki/Links): Links to various posts about LWT and the method of "learning with texts"
-* [Key bindings](https://github.com/jzohrab/lute/wiki/Keybindings): Key bindings while reading
-* [Customizing styles](https://github.com/jzohrab/lute/wiki/Customizing-Styles): Primitive styling/theme support
+* [Defining a language](https://github.com/jzohrab/lute/wiki/Language-Setup)
+* [Japanese support](https://github.com/jzohrab/lute/wiki/Japanese-Support)
+* [Reading with Lute](https://github.com/jzohrab/lute/wiki/Reading)
+* [Key bindings while reading](https://github.com/jzohrab/lute/wiki/Keybindings)
+* [Customizing styles](https://github.com/jzohrab/lute/wiki/Customizing-Styles)
+* [Links about "learning with texts"](https://github.com/jzohrab/lute/wiki/Links)
 
 # Troubleshooting
 
