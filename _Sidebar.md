@@ -2,11 +2,13 @@
 
 * [Home](https://github.com/jzohrab/lute/wiki)
 
-# Installation
+# Users
+
+## Installation
 
 * [Troubleshooting](https://github.com/jzohrab/lute/wiki/Troubleshooting-Installation)
 
-# Usage
+## Usage
 
 * [Defining a language](https://github.com/jzohrab/lute/wiki/Language-Setup)
 * [Japanese support](https://github.com/jzohrab/lute/wiki/Japanese-Support)
@@ -15,16 +17,24 @@
 * [Customizing styles](https://github.com/jzohrab/lute/wiki/Customizing-Styles)
 * [Links about "learning with texts"](https://github.com/jzohrab/lute/wiki/Links)
 
-# Troubleshooting
+## Troubleshooting
 
 * [500 internal server error](https://github.com/jzohrab/lute/wiki/500-Internal-Server-Error)
 * [Error logs](https://github.com/jzohrab/lute/wiki/Error-logs)
 
-# Upgrading
+## Upgrading
 
 * [Upgrading Lute](https://github.com/jzohrab/lute/wiki/Upgrading-Lute)
 * [Upgrading from v1.0.3 or earlier](https://github.com/jzohrab/lute/wiki/Upgrading-from-v1.0.3-or-earlier)
 
-# Niche tech docs
+# Developers
+
+## Development
+
+* [Development](https://github.com/jzohrab/lute/wiki/Development)
+* [DB export and restore](https://github.com/jzohrab/lute/wiki/DB-export-and-restore)
+* [Making a release](https://github.com/jzohrab/lute/wiki/Making-a-release)
+
+## Niche tech docs
 
 * [Migrating to userimages](https://github.com/jzohrab/lute/wiki/Migrating-to-userimages)
