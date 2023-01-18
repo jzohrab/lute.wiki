@@ -34,6 +34,7 @@
 * [Development](https://github.com/jzohrab/lute/wiki/Development)
 * [DB export and restore](https://github.com/jzohrab/lute/wiki/DB-export-and-restore)
 * [Making a release](https://github.com/jzohrab/lute/wiki/Making-a-release)
+* [How Lute stores data](https://github.com/jzohrab/lute/wiki/How-Lute-stores-data) (and querying the db manually)
 
 ## Niche tech docs
 
