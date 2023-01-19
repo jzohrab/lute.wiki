@@ -1,6 +1,7 @@
 # Introduction
 
 * [Home](https://github.com/jzohrab/lute/wiki)
+* [Lute's origin](https://github.com/jzohrab/lute/wiki/Project-origin)
 
 # Users
 
@@ -35,6 +36,7 @@
 * [DB export and restore](https://github.com/jzohrab/lute/wiki/DB-export-and-restore)
 * [Making a release](https://github.com/jzohrab/lute/wiki/Making-a-release)
 * [How Lute stores data](https://github.com/jzohrab/lute/wiki/How-Lute-stores-data) (and querying the db manually)
+* [To-do](https://github.com/jzohrab/lute/wiki/To-do)
 
 ## Niche tech docs
 
