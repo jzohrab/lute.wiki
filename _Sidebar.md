@@ -8,6 +8,7 @@
 
 ## Installation
 
+* [Installation](https://github.com/jzohrab/lute/wiki/Installation)
 * [Troubleshooting](https://github.com/jzohrab/lute/wiki/Troubleshooting-Installation)
 
 ## Usage
