@@ -1,6 +1,24 @@
 # Current state
 
-Dec 2022: MVP phase one is done (see "MVP Phase 1" below).  A bunch of LWT features were removed for the MVP.
+Dec 2022: MVP phase one is done (see "MVP Phase 1" below).
+
+# Features from LWT not ported into Lute
+
+A bunch of LWT features were removed for the initial launch of Lute.  All of the code was scrapped, as it was not manageable.  (That's my judgement as a former professional software guy.)
+
+These features *might* be re-introduced after the MVP is done.  I say *might* because I am not sure that they all *should* be re-introduced.
+
+| Feature | Notes |
+| --- | --- |
+| Chinese, and right-to-left languages | (Japanese parsing is included in Lute, if you have MeCab installed.)  Chinese, and right-to-left languages like Hebrew, are currently not supported, because I didn't have good test cases for those languages. |
+| Anki-like testing | The current LWT testing code isn't the best, and needs a massive rethink and re-architecture.  It assumes that it should just potentially test everything.  I should be able to select the terms I want to test, especially parent terms that implicitly include many child sentences.  In addition, I question whether Anki testing falls within the primary use-case of Lute, which is just to get you reading. |
+| multi-word edit screen | i.e. `/edit_words.php` - to be replaced by a datatables-type view. |
+| bulk translation | A good idea, but the code was pretty rough. |
+| Docker | This is probably a very good thing to look into, but users would have to have docker on their systems, which might not be common.  Who knows?  And, of course, the docker-to-database issue, which was a big deal a few years ago, might be tricky. |
+| theming | Symfony has theming options, should look into that. |
+| rss feeds | The current code was brittle for me, at least, it didn't work.  My guess is that it can be simplified. |
+| text annotations | i.e., texts.TxAnnotatedText field, and all "Improved annotation" such as `/print_impr_text.php?text=1`.  The data is currently stored in a non-relational way in the database, and doesn't need to be. |
+| db import and export | This is important, but needs to be looked at more carefully -- probably some kind of command-line tool would be best.  See [Exporting and restoring the database](./db_export_restore.md). |
 
 # Future
 
