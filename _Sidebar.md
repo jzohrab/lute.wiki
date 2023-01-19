@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/jzohrab/lute/wiki)
 * [Lute's origin](https://github.com/jzohrab/lute/wiki/Project-origin)
+* [Lute alternatives](https://github.com/jzohrab/lute/wiki/Lute-alternatives)
 
 # Users
 
