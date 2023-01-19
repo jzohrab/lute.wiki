@@ -10,6 +10,10 @@
 
 * [Overview](https://github.com/jzohrab/lute/wiki/Installation-overview)
 * [Installation](https://github.com/jzohrab/lute/wiki/Installation)
+** [on plain Apache](https://github.com/jzohrab/lute/wiki/Installing-with-plain-Apache)
+** [using WAMP](https://github.com/jzohrab/lute/wiki/Installing-with-XAMPP)
+** [using MAMP](https://github.com/jzohrab/lute/wiki/Installing-with-MAMP) (Mac users)
+
 * [Troubleshooting](https://github.com/jzohrab/lute/wiki/Troubleshooting-Installation)
 
 ## Usage
