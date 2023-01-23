@@ -41,9 +41,11 @@ For a mac, do the following:
 sudo vi /etc/hosts
 ```
 
-Add the line
+Add the following lines (note that all three lines seem to be necessary, per [this StackOverflow post](https://stackoverflow.com/questions/10064581/how-can-i-eliminate-slow-resolving-loading-of-localhost-virtualhost-a-2-3-secon):
 
 ```
+::1             lute.local
+fe80::1%lo0     lute.local
 127.0.0.1       lute.local
 ```
 
