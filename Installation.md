@@ -1,18 +1,24 @@
 # Installation
 
-Installation can be daunting, so here are some notes.
+To run Lute, you need:
+
+* the Lute code
+* an Apache server running PHP v8.1 (minimum)
+* a MySQL db server
+
+All of these can be run on your computer, you just need to install and set them up.  Some pre-packaged tools contain everything already (see below).  If you have tech experience, you can set them up individually yourself.
+
+## XAMPP
+
+XAMPP is pre-loaded package that has PHP, Apache, and MySQL.  It can be installed on Mac, Windows, and *nix.  See [installing on XAMPP](https://github.com/jzohrab/lute/wiki/Installing-with-XAMPP)
+
+## MAMP (Mac users only)
+
+MAMP also has PHP, Apache, and MySQL, but it's for Mac only.  As of my writing these wiki pages, it was more complicated to set up that XAMPP.  See [installing on MAMP](https://github.com/jzohrab/lute/wiki/Installing-with-MAMP)
 
 ## Installing your own Apache/PHP/MySQL stack
 
 If you're more technical, and are setting up your own Apache/Php/MySQL stack instead of using a pre-packaged thing like MAMP/XAMPP/Whatever, I'll assume you can get that rolling, but here are some quick notes for [installing on plain Apache](https://github.com/jzohrab/lute/wiki/Installing-with-plain-Apache).
-
-## Mac users
-
-If you have a Mac, you can use MAMP, a pre-loaded package that has PHP, Apache, and MySQL.  See [installing on MAMP](https://github.com/jzohrab/lute/wiki/Installing-with-MAMP)
-
-## Windows
-
-If you have Windows, you can use XAMPP, a pre-loaded package that has PHP, Apache, and MySQL.  See [installing on XAMPP](https://github.com/jzohrab/lute/wiki/Installing-with-XAMPP)
 
 ## Reference Apache config files
 
