@@ -13,12 +13,12 @@
   * [using XAMPP](https://github.com/jzohrab/lute/wiki/Installing-with-XAMPP)
   * [using MAMP](https://github.com/jzohrab/lute/wiki/Installing-with-MAMP) (Mac users)
   * [on plain Apache](https://github.com/jzohrab/lute/wiki/Installing-with-plain-Apache)
+* [Japanese support](https://github.com/jzohrab/lute/wiki/Japanese-Support)
 * [Troubleshooting](https://github.com/jzohrab/lute/wiki/Troubleshooting-Installation)
 
 ## Usage
 
 * [Defining a language](https://github.com/jzohrab/lute/wiki/Language-Setup)
-* [Japanese support](https://github.com/jzohrab/lute/wiki/Japanese-Support)
 * [Reading with Lute](https://github.com/jzohrab/lute/wiki/Reading)
 * [Key bindings while reading](https://github.com/jzohrab/lute/wiki/Keybindings)
 * [Customizing styles](https://github.com/jzohrab/lute/wiki/Customizing-Styles)
