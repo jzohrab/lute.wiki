@@ -29,5 +29,5 @@ I am currently using Lute to read texts in Spanish, and it works great.  It shou
 
 ### Why might you **not** use Lute?
 
-* Currently, Lute is an MVP, and many LWT features were removed for the MVP (see the Development To-Do list).  If that's a dealbreaker, Lute's not for you.
+* Currently, Lute is an MVP, and many LWT features were removed for the MVP (see the [Development To-Do list](https://github.com/jzohrab/lute/wiki/To-do) ).  If that's a dealbreaker, Lute's not for you.
 * Like LWT, Lute is currently the work of just one guy ... me.  And it has a user base of one ... also me.  I'll answer questions and fix issues as I can, but it's _currently_ just me working on this project.
