@@ -51,7 +51,11 @@ If this is set to `yes`, Lute will run the backup *from the Home page* every day
 
 If this is set to `yes`, Lute will print a warning *on the Home page* if the last backup was run more than one week ago.  Again, this is only from the home page.
 
+---
+
 # Cron job
+
+If you don't want Lute to manage your backups (you've set `BACKUP_ENABLED=no` in your `.env.local`), you might want to set up your own scheduled job for backups.
 
 Here's my backup script (it probably only works on a mac, but it might give you some ideas).  It backs up specified databases to a folder in my dropbox, creating a new datetime-stamped folder for each backup (eg `23-03-27-20-06-1679972769/`), and also zips up the images in public/userimages to `userimages.tar.gz`.  Note the complete disregard for security :-/
 
