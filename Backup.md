@@ -50,3 +50,75 @@ If this is set to `yes`, Lute will run the backup *from the Home page* every day
 ## BACKUP_WARN
 
 If this is set to `yes`, Lute will print a warning *on the Home page* if the last backup was run more than one week ago.  Again, this is only from the home page.
+
+# Cron job
+
+Here's my backup script (it probably only works on a mac, but it might give you some ideas).  It backs up specified databases to a folder in my dropbox, creating a new datetime-stamped folder for each backup (eg `23-03-27-20-06-1679972769/`), and also zips up the images in public/userimages to `userimages.tar.gz`.  Note the complete disregard for security :-/
+
+```
+# file: /Users/jeff/crons/backup-lute/do_backup.sh
+
+#!/bin/bash
+set -e
+# set -x
+
+# copied and mod'ed from https://gist.github.com/zertrin/5883555
+
+DBUSER="root"
+DBPASS="root"
+BACKUPROOT="/Users/jeff/Dropbox/LuteCronBackup"
+MYSQLBINROOT="/usr/local/bin"
+DATEFORMAT=`date +%y-%m-%d-%H-%M-%s`
+BACKUPDIR="${BACKUPROOT}/${DATEFORMAT}"
+
+DBS="lute test_lute learning-with-texts"
+
+echo "Cleaning up backup directory..."
+find $BACKUPROOT -type d -ctime +7 -exec rm -rf {} +
+echo "Cleaning done."
+
+if [ ! -d ${BACKUPDIR} ]; then
+  echo "Creating backup directory ${BACKUPDIR} ..."
+  if ! mkdir -p ${BACKUPDIR}; then
+    echo "Backup directory ${BACKUPDIR} could not be created by this user: ${USER}" 1>&2
+    echo "Aborting..." 1>&2
+    exit 1
+  else
+    echo "... done."
+  fi
+elif [ ! -w ${BACKUPDIR} ]; then
+  echo "Backup directory ${BACKUPDIR} is not writeable by this user: ${USER}" 1>&2
+  echo "Aborting..." 1>&2
+  exit 1
+fi
+
+for DBNAME in $DBS
+do
+  echo "Exporting ${DBNAME} ..."
+  $MYSQLBINROOT/mysqldump -u $DBUSER -p$DBPASS $DBNAME | gzip > $BACKUPDIR/$DBNAME.sql.gz
+  echo "... done."
+done
+
+echo "Copying images to ${BACKUPROOT} ..."
+cp -R /Users/jeff/Public/lute/public/userimages $BACKUPROOT/
+echo "done."
+
+# Zipping doesn't do much ... from 13MB to 10MB...
+echo "Zipping images..."
+pushd $BACKUPROOT
+tar -czf userimages.tar.gz userimages/
+rm -rf userimages/
+popd
+echo "done."
+
+echo
+echo "Finished backups in ${BACKUPDIR}:"
+ls -larth $BACKUPDIR
+```
+
+I then schedule this in my crontab as follows:
+
+```
+$ crontab -l
+0 */3 * * * pushd /Users/jeff/crons/backup-lute && ./do_backup.sh && popd >> /tmp/cron.out 2>&1
+```
