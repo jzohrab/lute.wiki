@@ -14,6 +14,7 @@
   * [using MAMP](https://github.com/jzohrab/lute/wiki/Installing-with-MAMP) (Mac users)
   * [on plain Apache](https://github.com/jzohrab/lute/wiki/Installing-with-plain-Apache)
 * [Japanese support](https://github.com/jzohrab/lute/wiki/Japanese-Support)
+* [Backup](https://github.com/jzohrab/lute/wiki/Backup)
 * [Troubleshooting](https://github.com/jzohrab/lute/wiki/Troubleshooting-Installation)
 
 ## Usage
