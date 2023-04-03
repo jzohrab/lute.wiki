@@ -21,6 +21,8 @@
 
 * [Defining a language](https://github.com/jzohrab/lute/wiki/Language-Setup)
 * [Reading with Lute](https://github.com/jzohrab/lute/wiki/Reading)
+* [Parent terms](https://github.com/jzohrab/lute/wiki/Parent-Terms)
+* [Importing web pages](https://github.com/jzohrab/lute/wiki/Importing-Web-Pages)
 * [Key bindings while reading](https://github.com/jzohrab/lute/wiki/Keybindings)
 * [Customizing styles](https://github.com/jzohrab/lute/wiki/Customizing-Styles)
 
