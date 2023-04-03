@@ -31,7 +31,7 @@ BACKUP_AUTO=yes
 BACKUP_WARN=yes
 ```
 
-**Note: be sure to remove the '#' at the start of each `BACKUP_` line to enable the key! :-) **
+**Note: be sure to remove the '#' at the start of each `BACKUP_` line to enable the key!** :-)
 
 ## Config key notes
 
