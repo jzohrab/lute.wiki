@@ -23,9 +23,6 @@
 * [Reading with Lute](https://github.com/jzohrab/lute/wiki/Reading)
 * [Key bindings while reading](https://github.com/jzohrab/lute/wiki/Keybindings)
 * [Customizing styles](https://github.com/jzohrab/lute/wiki/Customizing-Styles)
-* [Links about "learning with texts"](https://github.com/jzohrab/lute/wiki/Links)
-* [Unicode restrictions](https://github.com/jzohrab/lute/wiki/Unicode-restrictions)
-* [No Wordpress integration](https://github.com/jzohrab/lute/wiki/No-Wordpress-integration)
 
 ## Troubleshooting
 
@@ -54,3 +51,6 @@
 # Misc
 
 * [Third-party licenses](https://github.com/jzohrab/lute/wiki/Third-Party-Licenses)
+* [Links about "learning with texts"](https://github.com/jzohrab/lute/wiki/Links)
+* [Unicode restrictions](https://github.com/jzohrab/lute/wiki/Unicode-restrictions)
+* [No Wordpress integration](https://github.com/jzohrab/lute/wiki/No-Wordpress-integration)
