@@ -12,7 +12,7 @@ As a techie, I feel that creating your own cron (scheduled) job is best, but if 
 
 Lute provides a simple backup facility that creates a database dump file (using `mysqldump`) and copies all of your term images to a backup folder that you specify.  _(First iteration of this feature delivered late March 2023, things may change in future releases if needed.)_
 
-The keys are specified in your `.env.local` file.  Here are the keys and some notes:
+The keys are specified in your `.env.local` file.  If you already have an `.env.local` file, you can copy the keys from the `.env.local.example` file, or from the snippet below:
 
 ```
 # Enable automatic (and manual) backup via Lute? (yes/no)
@@ -31,19 +31,33 @@ BACKUP_AUTO=yes
 BACKUP_WARN=yes
 ```
 
-## BACKUP_ENABLED
+**Note: be sure to remove the '#' at the start of each `BACKUP_` line to enable the key! :-) **
+
+## Config key notes
+
+### BACKUP_ENABLED
 
 This key is *required*.  Set `BACKUP_ENABLED=no` if you're handling your own backups with scripts or whatever, and `BACKUP_ENABLED=yes` if you want to run them through the Lute UI or have Lute do daily backups.
 
-## BACKUP_MYSQLDUMP_COMMAND
+### BACKUP_MYSQLDUMP_COMMAND
 
 This is *probably* going to just be `BACKUP_MYSQLDUMP_COMMAND=mysqldump`, but you may have a different setup for your machine.  Try setting it to `mysqldump` first and see if the backup works.
 
-## BACKUP_DIR
+Examples of this setting for other systems:
+
+| system | setting |
+| --- | --- |
+| Mac, regular mysql installation | `BACKUP_MYSQLDUMP_COMMAND=mysqldump` |
+| Mac, MAMP | `BACKUP_MYSQLDUMP_COMMAND=/Applications/MAMP/Library/bin/mysqldump` |
+| Windows, XAMPP | `BACKUP_MYSQLDUMP_COMMAND=C:\\xampp\\mysql\\bin\\mysqldump.exe` |
+
+Note the double backslash for windows!
+
+### BACKUP_DIR
 
 This is the *existing* directory where a gzipped database export, and copy of all of your images, will be sent.  Set this to something that is backed up, such as to a DropBox folder or similar.  For me on my mac, I have this set to `BACKUP_DIR=/Users/jeff/Dropbox/LuteBackup`.
 
-## BACKUP_AUTO
+### BACKUP_AUTO
 
 If this is set to `yes`, Lute will run the backup *from the Home page* every day.  Note that this is only from the Home page, so if you have a book open for reading for 2 weeks, it won't be backed up. :-)
 
@@ -51,6 +65,10 @@ If this is set to `yes`, Lute will run the backup *from the Home page* every day
 
 If this is set to `yes`, Lute will print a warning *on the Home page* if the last backup was run more than one week ago.  Again, this is only from the home page.
 
+## Test it out!
+
+Once you've set the keys, go to the Lute home page, and click "Create backup".  Then check that the file is created correctly in the `BACKUP_DIR` you specified.
+ 
 ---
 
 # Cron job
