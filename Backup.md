@@ -22,7 +22,7 @@ BACKUP_ENABLED=true
 BACKUP_MYSQLDUMP_COMMAND=mysqldump
 
 # Where to put backups (folder must exist):
-BACKUP_DIR=/Users/yourname/Dropbox/LuteBackup
+BACKUP_DIR=/full/path/to/your/backup/folder
 
 # Run backups automatically (daily)?  (yes/no)
 BACKUP_AUTO=yes
