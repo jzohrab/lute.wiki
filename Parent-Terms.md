@@ -54,4 +54,6 @@ I clicked "has", "had", etc.
 
 ## 2. Set the parent
 
-In the "Set parent" box, I typed "to" and Lute showed "to have".  When I click "go", those terms will be assigned to the parent.
+In the "Set parent" box, I typed "to" and Lute showed "to have".  When I click "go", those terms will be assigned to the parent:
+
+> ![image](https://user-images.githubusercontent.com/1637133/229644031-7caf5b7b-001c-42d2-9a38-1d206c15b3d4.png)
