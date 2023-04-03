@@ -20,6 +20,18 @@ If you hover over the word, the information is shown in a pop-up:
 
 > ![image](https://user-images.githubusercontent.com/1637133/229638180-6380b46d-a3d1-44c6-b4bd-c1bbc4d43558.png)
 
+When you are done reading a page, you can mark any remaining terms as "well known" using the checkmark buttons at the bottom of the page:
+
+> ![image](https://user-images.githubusercontent.com/1637133/229638459-87024c96-3f7c-4d6f-946f-28bbb724ed1f.png)
+
+The green checkmark sets any blue items to "well known", the checkmark with the ">" sets all to well-known and moves to the next page.
+
+Here's what the page looks like after the green checkmark is clicked:
+
+> ![image](https://user-images.githubusercontent.com/1637133/229638664-a18468fc-2714-4b72-99d3-90e6a405e1ed.png)
+
+Lute has other features like hotkeys to quickly set term statuses (New, Learning, Well-known, Ignore), bulk updates, parent terms, term images, etc.  You can try these out in the tutorial (text below).
+
 
 ## Tutorial
 
