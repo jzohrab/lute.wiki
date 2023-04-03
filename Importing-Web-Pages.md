@@ -4,7 +4,7 @@ For example, a good source for Spanish news is bbc.com/mundo.  If you find a sto
 
 > ![image](https://user-images.githubusercontent.com/1637133/229644506-c1dbda58-ea4f-4c33-a304-417834da0ed0.png)
 
-Copy the URL "https://www.bbc.com/mundo/noticias-65130863" and paste it in the text box:
+Copy the URL `https://www.bbc.com/mundo/noticias-65130863` and paste it in the text box:
 
 > ![image](https://user-images.githubusercontent.com/1637133/229644728-a35eb147-1a0d-4933-8e45-c5533d92a641.png)
 
