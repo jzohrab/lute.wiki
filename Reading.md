@@ -18,7 +18,7 @@ When you save the term, the reading pane is updated:
 
 If you hover over the word, the information is shown in a pop-up:
 
-> ![image](https://user-images.githubusercontent.com/1637133/229637574-e481e297-e67b-4902-8793-e68ba7cff616.png)
+> ![image](https://user-images.githubusercontent.com/1637133/229638008-082c6d02-1f3f-4ea7-82f6-3bb21c023250.png)
 
 
 ## Tutorial
