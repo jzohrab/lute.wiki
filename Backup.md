@@ -41,7 +41,7 @@ This is *probably* going to just be `BACKUP_MYSQLDUMP_COMMAND=mysqldump`, but yo
 
 ## BACKUP_DIR
 
-This is the *existing* directory where a gzipped database export, and copy of all of your images, will be sent.  Set this to something that is backed up, such as to a DropBox folder or similar.  For me on my mac, I have this set to `BACKUP_MYSQLDUMP_COMMAND=/Users/jeff/Dropbox/LuteBackup`.
+This is the *existing* directory where a gzipped database export, and copy of all of your images, will be sent.  Set this to something that is backed up, such as to a DropBox folder or similar.  For me on my mac, I have this set to `BACKUP_DIR=/Users/jeff/Dropbox/LuteBackup`.
 
 ## BACKUP_AUTO
 
