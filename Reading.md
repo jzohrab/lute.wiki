@@ -1,6 +1,29 @@
 # Reading
 
-_(Note: The below information is a copy-paste of the Tutorial loaded in the demo, with some images added.)_
+Lute comes with a tutorial demo, so you can try it out yourself ... but here's a very brief overview of the key features:
+
+When you first open a text, it will look something like this:
+
+![image](https://user-images.githubusercontent.com/1637133/229636558-27c92714-1f48-4ca2-867b-c1a0e20a391e.png)
+
+All of these words are blue because they are "unknown" - according to Lute, this is the first time you're seeing these words.
+
+If you click on a word, you can add a definition and some detail:
+
+![image](https://user-images.githubusercontent.com/1637133/229637098-f8b2a7a6-a1da-4e59-9403-73ca627e96f3.png)
+
+When you save the term, the reading pane is updated:
+
+![image](https://user-images.githubusercontent.com/1637133/229637252-ee2db1c6-3201-4213-8551-4353cf62543e.png)
+
+If you hover over the word, the information is shown in a pop-up:
+
+![image](https://user-images.githubusercontent.com/1637133/229637574-e481e297-e67b-4902-8793-e68ba7cff616.png)
+
+
+## Tutorial
+
+Lute comes with a "Tutorial" text so you can try things out.  Below is the text of that Tutorial.
 
 ---
 
