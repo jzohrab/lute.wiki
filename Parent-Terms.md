@@ -35,3 +35,23 @@ Note that the new parent term ("dog") gets the exact same information as the new
 While this might feel counter-intuitive, I've found that it provides the fastest input and term definition for Lute as I'm reading.  If I need, I can go back to the parent term later and clean things up.
 
 # Bulk assigning parents
+
+You can bulk assign terms to a *pre-defined* parent from the Terms screen (Home > Terms).  Below shows how it's done:
+
+> ![image](https://user-images.githubusercontent.com/1637133/229642496-dd836882-4c6b-4f3a-90d2-7e254ef07ae7.png)
+
+I had several terms which should be mapped to the *pre-defined* parent term "to have" (the infinitive).
+
+## 1. Search for the terms you want
+
+Filter for terms with the Search box in the top right.
+
+In that box, I entered "^ha".  "^" is a special search character that says "the start of a word", so "^ha" means "show every term that starts with "ha".  If I had entered just "ha", terms such as "chat", "that", and "shorthair" would have been included.
+
+## 2. Check the boxes next to the terms you want to assign
+
+I clicked "has", "had", etc.
+
+## 2. Set the parent
+
+In the "Set parent" box, I typed "to" and Lute showed "to have".  When I click "go", those terms will be assigned to the parent.
