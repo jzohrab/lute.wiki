@@ -2,11 +2,9 @@ Nothing here is planned, no dates assigned or anything.  A laundry list of stuff
 
 # Features
 
-* IMPORTANT: **backup and restore**.  Users can create their own cron scripts for db backups, but this could potentially be a part of Lute.  Data is critical.
 * IMPORTANT: **Anki exports**.  I want Lute to stay focussed as a reading app, but export to Anki is potentially a very useful feature.
 * statistics
 * tracking "words read" per day
-* implement news feeds/article imports - simplify importing of a web page
 * import terms
 * manage term tags
 * manage text tags
@@ -21,7 +19,7 @@ See "features from LWT not ported into Lute" below for other things.
 * Command-line job to fix bad multiword expressions.  See devscripts/verify_mwords.sql for a starting point.
 * Check text length constraint - 65K too long.
 * Fix docs for exporting a DB backup, skip triggers (trigger in dumpfile was causing mysql to fail on import)
-* Language "reparse all texts" on language change - or just reparse on open
+* Language "reparse texts" on language change - could accomplish this by deleting all texttokens for that language, b/c texts are parsed on demand
 
 # Work for project stability, addressing tech debt
 
