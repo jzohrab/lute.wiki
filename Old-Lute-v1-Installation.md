@@ -1,4 +1,4 @@
-**Lute v1 has been replaced by v2, which is substantially easier to install.  See the Installation page for details.**
+**Lute v1 has been replaced by v2, which is substantially easier to install.  See the [Installation page](https://github.com/jzohrab/lute/wiki/Installation) for details.**
 
 # V1 Installation
 
