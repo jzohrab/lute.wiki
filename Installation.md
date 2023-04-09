@@ -1,26 +1,29 @@
 # Installation
 
-To run Lute, you need:
+To run Lute, you need at least the following:
 
-* the Lute code
-* an Apache server running PHP v8.1 (minimum)
-* a MySQL db server
+* PHP v8.1 (minimum)
+* Lute itself
 
-All of these can be run on your computer, you just need to install and set them up.  Some pre-packaged tools contain everything already (see below).  If you have tech experience, you can set them up individually yourself.
+## PHP
 
-## XAMPP
+The steps to install PHP depend on your system.  You'll need to setup PHP so that it can be run from the command line.
 
-XAMPP is pre-loaded package that has PHP, Apache, and MySQL.  It can be installed on Mac, Windows, and *nix.  See [installing on XAMPP](https://github.com/jzohrab/lute/wiki/Installing-with-XAMPP)
+### Windows
 
-## MAMP (Mac users only)
+Ref https://www.geeksforgeeks.org/how-to-install-php-in-windows-10/
 
-MAMP also has PHP, Apache, and MySQL, but it's for Mac only.  As of my writing these wiki pages, it was more complicated to set up that XAMPP.  See [installing on MAMP](https://github.com/jzohrab/lute/wiki/Installing-with-MAMP)
+### Mac
 
-## Installing your own Apache/PHP/MySQL stack
+* install homebrew, by following the instructions at [brew.sh](https://brew.sh/)
+* On Terminal, run: `brew install php`
 
-If you're more technical, and are setting up your own Apache/Php/MySQL stack instead of using a pre-packaged thing like MAMP/XAMPP/Whatever, I'll assume you can get that rolling, but here are some quick notes for [installing on plain Apache](https://github.com/jzohrab/lute/wiki/Installing-with-plain-Apache).
+## Get Lute
 
-## Reference Apache config files
+TODO docs here
 
-I find Apache configuration daunting as well, so the repository has some sample apache config files (ref https://github.com/jzohrab/lute/tree/master/docs/installation/sample_apache_config_files).  These are for reference only, but maybe they will help someone.
+## (Not required) Setting up a web server
 
+You can run Lute using PHP's built-in web server, so there's no need to set up your own server with Apache, Nginx, etc.  Of course, if you want to set up your own web server for whatever reason, you can -- in that case, I'll assume you already know what you're doing, and won't give any extra instructions.
+
+Lute uses Sqlite, which is built in to PHP.
