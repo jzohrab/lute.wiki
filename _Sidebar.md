@@ -1,7 +1,6 @@
 # Introduction
 
 * [Home](https://github.com/jzohrab/lute/wiki)
-* [Lute's origin](Project-origin)
 * [Lute alternatives](Lute-alternatives)
 
 # Users
@@ -49,6 +48,7 @@
 
 # Misc
 
+* [Lute's origin](Project-origin)
 * [Third-party licenses](Third-Party-Licenses)
 * [Links about "learning with texts"](Links)
 * [Unicode restrictions](Unicode-restrictions)
