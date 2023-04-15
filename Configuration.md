@@ -7,7 +7,7 @@ The .env file is slightly different for Docker and non-Docker setups.  Regardles
 ## Docker
 
 1. Create a directory for backups on your system somewhere (e.g., in ~/Dropbox/LuteBackup)
-2. change BACKUP_HOST_DIR to that path.
+2. Change `BACKUP_HOST_DIR` to that path.
 
 Continue with "Common configuration" below.
 
@@ -20,22 +20,11 @@ Continue with "Common configuration" below.
 
 ## Common configuration
 
-You may want to change other `BACKUP_` entries in the `.env` file.
+You may want to change other `BACKUP_` entries in the `.env` file.  See the "Backup" config notes below.
 
-# Notes about the Config keys
-
-## Database
+# Config notes
 
 ## Backup
-
-If you were using a paid service like LingQ, they'd have a backup plan in place so you wouldn't lose any data in case of technical problems.  You should do the same!
-
-There are a few options:
-
-* Use Lute's built-in backup feature.
-* Run your own backup scripts, cron job, etc.
-
-As a techie, I feel that creating your own cron (scheduled) job is best, but if that's too tough then you can use Lute to do it for you.
 
 Lute provides a simple backup facility that creates copies your Sqlite database and all of your term images to a backup folder that you specify.
 
