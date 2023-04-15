@@ -1,14 +1,14 @@
 To set up Lute for use on your computer, do the following:
 
-## 1. Set up the environment.
+## 1. Install all necessary dependencies.
 
 The easiest way to do this is to use [Docker](Installation-using-docker).
 
-If you prefer you can also [install all dependencies](Installing-all-dependencies) directly on your machine
+You can also [manually install all dependencies](Installing-all-dependencies) directly on your machine
 
 ## 2. Get the code.
 
-Create a directory on your machine -- the location doesn't matter -- and download and unzip the [latest release](https://github.com/jzohrab/lute/releases) to that folder.
+Create a directory anywhere on your machine and download and unzip the [latest release](https://github.com/jzohrab/lute/releases) to that folder.
  
 ## 3. Configure Lute.
 
