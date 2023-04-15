@@ -11,6 +11,8 @@ The .env file is slightly different for Docker and non-Docker setups.  Regardles
 
 Continue with "Common configuration" below.
 
+_Note:_ The settings in this file are passed to the container when you do `docker compose up`.  If you edit the `.env` file, you'll need to restart the containers with `docker composer stop; docker compose up`.
+
 ## Non-Docker
 
 1. Create a directory for backups on your system somewhere (e.g., ~/Dropbox/LuteBackup)
