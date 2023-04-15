@@ -1,5 +1,3 @@
-**These installation instructions are for Lute v2, using a Sqlite database.  V2 is still pre-alpha.  Please join the discord to discuss!**
-
 # Installing all dependencies
 
 To run Lute, you need at least the following:
