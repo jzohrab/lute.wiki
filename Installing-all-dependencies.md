@@ -1,12 +1,14 @@
 **These installation instructions are for Lute v2, using a Sqlite database.  V2 is still pre-alpha.  Please join the discord to discuss!**
 
-# Installation
+# Installing all dependencies
 
 To run Lute, you need at least the following:
 
 * PHP v8.1 (minimum)
 * Sqlite
-* Lute itself
+* MeCab (for people studying Japanese)
+
+(All of these components are included in the Docker image, so it might be easier to 
 
 Steps for installing these components are given below.
 
@@ -17,6 +19,7 @@ Open up a command prompt, and type the following (the `$` is my shell prompt):
 ```
 $ php --version
 $ sqlite3 --version
+$ mecab --version  # if installed
 ```
 
 If either of these say anything like "command not found", it's not installed correctly.
@@ -57,9 +60,51 @@ See https://www.kiltandcode.com/2021/01/21/how-to-install-and-use-sqlite-on-wind
 
 Sqlite comes pre-installed on mac.
 
-## Get Lute
+## MeCab
 
-TODO docs here
+Lute users who are studying Japanese will need to install MeCab and an appropriate dictionary for parsing Japanese text.  If MeCab is not installed or not on your PATH, you will not be able to parse Japanese texts.
+
+### Mac
+
+You can install MeCab and a dictionary using `homebrew`:
+
+```
+brew install mecab
+brew install mecab-ipadic
+```
+
+### Windows
+
+> better instructions needed!
+
+On Windows, Lute tests a few places for MeCab:
+
+```
+where /R "%ProgramFiles%\\MeCab\\bin" mecab.exe'
+where /R "%ProgramFiles(x86)%\\MeCab\\bin" mecab.exe'
+where mecab.exe
+```
+
+### Linux
+
+Use apt-get:
+
+```
+sudo apt-get update -y
+sudo apt-get install -y mecab mecab-ipadic-utf8
+```
+
+### Testing your MeCab installation
+
+Test mecab from the terminal:
+
+```
+$ mecab
+すもももももももものうち
+すもも    名詞,一般,*,*,*,*,すもも,スモモ,スモモ
+も    助詞,係助詞,*,*,*,*,も,モ,モ
+もも    名詞,一般,*,*,*,*,もも,モモ,モモ
+```
 
 ---
 

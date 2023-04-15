@@ -1,10 +1,10 @@
 # Development
 
-Install [composer](https://getcomposer.org/download/).
-
-Then install dependencies:
-
-`composer install --dev`
+* Install the dependencies necessary (Sqlite, PHP 8.1+) in whatever environment you see fit.
+* Install [composer](https://getcomposer.org/download/).
+* Clone the repo
+* Install dependencies: `composer install --dev`
+* Configure your .env file and .env.test files
 
 ## Branches
 
@@ -16,7 +16,7 @@ This project uses [gitflow](https://www.gitkraken.com/learn/git/git-flow).
 
 ## Tests
 
-**Important!  You have to use the config file phpunit.xml.dist when running tests!**  So either specify that file, or use the composer test command:
+**Important!  You have to use the config file phpunit.xml.dist when running tests!**  So either specify that file, or use the composer test command(s):
 
 ```
 ./bin/phpunit -c phpunit.xml.dist tests/src/Repository/TextRepository_Test.php
@@ -34,7 +34,7 @@ Examples:
 
 ```
 # Run everything
-composer test tests
+composer test
 
 # Single file
 composer test tests/src/Repository/TextRepository_Test.php
@@ -52,7 +52,6 @@ composer test:group xxx
   db:migrate               Run db migrations.
   db:newrepeat             Make a new repeatable db migration script (for triggers, etc)
   db:newscript             Make a new db migration script
-  db:which                 What db connecting to
  dev
   dev:class                Show public interface methods of class
   dev:data:load            Abuse the testing system to load the dev db with some data.

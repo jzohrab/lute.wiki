@@ -1,3 +1,5 @@
+# CHECK FOR TODO
+
 # Introduction
 
 * [Home](https://github.com/jzohrab/lute/wiki)
@@ -8,12 +10,10 @@
 ## Installation
 
 * [Overview](Installation-overview) TODO
-* [Installation](Installation) TODO
   * [With Docker](Installation-using-docker) TODO
-  * [Without Docker](Installation-without-docker) TODO
-    * [Japanese support](Japanese-Support) TODO
+  * [Without Docker](Installing-all-dependencies) TODO
 * [Configuration](Configuration) TODO
-* [Troubleshooting](Troubleshooting-Installation) TODO
+* [Troubleshooting](Troubleshooting-Installation)
 
 ## Usage
 
@@ -60,5 +60,7 @@
   * [using XAMPP](Installing-with-XAMPP)
   * [using MAMP](Installing-with-MAMP) (Mac users)
   * [on plain Apache](Installing-with-plain-Apache)
+* [Mecab and Apache](Mecab-and-Apache) TODO
+* [Troubleshooting](V1-Troubleshooting-Installation)
 * [Upgrading from v1.0.3 or earlier](Upgrading-from-v1.0.3-or-earlier)
 * [DB export and restore](DB-export-and-restore)
