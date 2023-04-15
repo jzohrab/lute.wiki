@@ -1,23 +1,28 @@
-Your environment is configured in the `.env` file in the project root directory.
+Your environment is configured in the `.env` file in the project root directory, using your favorite text editor (vim, Notepad, emacs, etc).
 
-# General notes
+The .env file is slightly different for Docker and non-Docker setups.  Regardless, _most_ settings in the existing .env file should be fine as defaults.  If the `.env` file says "Don't change this", then ... please don't.
 
-The `.env` file is your personal settings.  It's a config file, so some things are handled specially:
+# Configuration
 
-Comments:
+## Docker
 
-```
-# Lines starting with "#" are comments and are ignored.
-```
+1. Create a directory for backups on your system somewhere (e.g., in ~/Dropbox/LuteBackup)
+2. change BACKUP_HOST_DIR to that path.
 
-Settings: Settings are set per line, as "SETTING=value".  Spaces are not allowed.  e.g., these are no good:
+Continue with "Common configuration" below.
 
-```
-BADEXAMPLE = something
-BADEXAMPLE2=spaces between words
-```
+## Non-Docker
 
-# Config sections
+1. Create a directory for backups on your system somewhere (e.g., ~/Dropbox/LuteBackup)
+2. change `BACKUP_DIR` to that path.
+
+Continue with "Common configuration" below.
+
+## Common configuration
+
+You may want to change other `BACKUP_` entries in the `.env` file.
+
+# Notes about the Config keys
 
 ## Database
 
@@ -68,6 +73,21 @@ If this is set to `yes`, Lute will run the backup *from the Home page* every day
 
 If this is set to `yes`, Lute will print a warning *on the Home page* if the last backup was run more than one week ago.  Again, this is only from the home page.
 
-### Test it out!
+# Config file format
 
-Once you've set the keys, go to the Lute home page, and click "Create backup".  Then check that the file is created correctly in the `BACKUP_DIR` you specified.
+Lines starting with `#` are ignored.
+Settings are set per line, as `SETTING=value`, and spaces are not allowed.
+
+For example:
+
+```
+# This line is a comment, and is ignored.
+
+# These have spaces, and so won't work
+BADEXAMPLE = something
+BADEXAMPLE2=spaces between words
+
+# These are OK:
+GOOD_EXAMPLE=something_good
+GOOD_EX_2="this has quotes and so is ok"
+```

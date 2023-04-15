@@ -11,8 +11,8 @@
 
 * [Overview](Installation-overview)
   * [With Docker](Installation-using-docker)
-  * [Without Docker](Installing-all-dependencies) TODO
-* [Configuration](Configuration) TODO
+  * [Without Docker](Installing-all-dependencies)
+* [Configuration](Configuration)
 * [Troubleshooting](Troubleshooting-Installation)
 
 ## Usage
