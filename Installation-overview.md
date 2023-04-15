@@ -16,3 +16,4 @@ Configure Lute by editing the environment file, `.env`, in the root folder of th
 
 ## 4. Run it!
 
+[Start Lute](Starting-and-stopping).
