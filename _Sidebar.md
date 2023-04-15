@@ -17,7 +17,7 @@
 
 ## Usage
 
-* [Starting and stopping Lute](Starting-stopping) TODO
+* [Starting and stopping Lute](Starting-and-stopping)
 * [Defining a language](Language-Setup)
 * [Reading with Lute](Reading)
 * [Parent terms](Parent-Terms)
