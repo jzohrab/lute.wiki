@@ -1,5 +1,3 @@
-# CHECK FOR TODO
-
 # Introduction
 
 * [Home](https://github.com/jzohrab/lute/wiki)
@@ -60,7 +58,7 @@
   * [using XAMPP](Installing-with-XAMPP)
   * [using MAMP](Installing-with-MAMP) (Mac users)
   * [on plain Apache](Installing-with-plain-Apache)
-* [Mecab and Apache](Mecab-and-Apache) TODO
+* [Mecab and Apache](Mecab-and-Apache)
 * [Troubleshooting](V1-Troubleshooting-Installation)
 * [Upgrading from v1.0.3 or earlier](Upgrading-from-v1.0.3-or-earlier)
 * [DB export and restore](DB-export-and-restore)
