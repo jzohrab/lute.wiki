@@ -10,7 +10,7 @@
 
 * [Overview](https://github.com/jzohrab/lute/wiki/Installation-overview)
 * [Installation](https://github.com/jzohrab/lute/wiki/Installation)
-* [v1 Installation - deprecated](https://github.com/jzohrab/lute/wiki/v1-installation/Old-Lute-v1-Installation)
+* [v1 Installation - deprecated](https://github.com/jzohrab/lute/wiki/Old-Lute-v1-Installation)
   * [using XAMPP](https://github.com/jzohrab/lute/wiki/v1-installation/Installing-with-XAMPP)
   * [using MAMP](https://github.com/jzohrab/lute/wiki/v1-installation/Installing-with-MAMP) (Mac users)
   * [on plain Apache](https://github.com/jzohrab/lute/wiki/v1-installation/Installing-with-plain-Apache)
