@@ -10,7 +10,7 @@
 ## Installation
 
 * [Overview](Installation-overview)
-  * [With Docker](Installation-using-docker) TODO
+  * [With Docker](Installation-using-docker)
   * [Without Docker](Installing-all-dependencies) TODO
 * [Configuration](Configuration) TODO
 * [Troubleshooting](Troubleshooting-Installation)

@@ -1,10 +1,7 @@
-If you have Docker installed, you can build a complete environment for Lute with a single command from the Lute root directory
+If you have Docker installed, you can build a complete environment for Lute with a single shell command from the Lute root directory:
 
 ```
-# In terminal / shell:
-
 $ cd /path/to/your/Lute
-
 $ docker compose build
 ```
 
