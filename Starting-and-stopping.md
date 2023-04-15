@@ -21,6 +21,8 @@ $ cd /path/to/your/Lute
 $ docker compose stop
 ```
 
+The Windows command line _will_ work for this, provided you have installed Docker Desktop, but it is **considerably** slower than either the Linux command line or Windows Subsystem for Linux (WSL).
+
 # Not using Docker
 
 ```
