@@ -8,18 +8,17 @@
 
 ## Installation
 
-* [Overview](Installation-overview)
-* [Installation](Installation)
-* [v1 Installation - deprecated](Old-Lute-v1-Installation)
-  * [using XAMPP](Installing-with-XAMPP)
-  * [using MAMP](Installing-with-MAMP) (Mac users)
-  * [on plain Apache](Installing-with-plain-Apache)
-* [Japanese support](Japanese-Support)
-* [Configuration](Configuration)
-* [Troubleshooting](Troubleshooting-Installation)
+* [Overview](Installation-overview) TODO
+* [Installation](Installation) TODO
+  * [With Docker](Installation-using-docker) TODO
+  * [Without Docker](Installation-without-docker) TODO
+    * [Japanese support](Japanese-Support) TODO
+* [Configuration](Configuration) TODO
+* [Troubleshooting](Troubleshooting-Installation) TODO
 
 ## Usage
 
+* [Starting and stopping Lute](Starting-stopping) TODO
 * [Defining a language](Language-Setup)
 * [Reading with Lute](Reading)
 * [Parent terms](Parent-Terms)
@@ -27,29 +26,26 @@
 * [Key bindings while reading](Keybindings)
 * [Customizing styles](Customizing-Styles)
 
+## Upgrading
+
+* [Migration from v1 to v2](Migrating-from-v1-to-v2) TODO
+* [Upgrading Lute](Upgrading-Lute) TODO
+
 ## Troubleshooting
 
 * [500 internal server error](500-Internal-Server-Error)
 * [Error logs](Error-logs)
-
-## Upgrading
-
-* [Upgrading Lute](Upgrading-Lute)
-* [Upgrading from v1.0.3 or earlier](Upgrading-from-v1.0.3-or-earlier)
 
 # Developers
 
 ## Development
 
 * [Development](Development)
-* [DB export and restore](DB-export-and-restore)
 * [Making a release](Making-a-release)
 * [How Lute stores data](How-Lute-stores-data) (and querying the db manually)
 * [To-do](To-do)
 
 ## Niche tech docs
-
-* [Migrating to userimages](Migrating-to-userimages)
 
 # Misc
 
@@ -57,3 +53,12 @@
 * [Links about "learning with texts"](Links)
 * [Unicode restrictions](Unicode-restrictions)
 * [No Wordpress integration](No-Wordpress-integration)
+
+## v1 docs (deprecated)
+
+* [v1 Installation](Old-Lute-v1-Installation)
+  * [using XAMPP](Installing-with-XAMPP)
+  * [using MAMP](Installing-with-MAMP) (Mac users)
+  * [on plain Apache](Installing-with-plain-Apache)
+* [Upgrading from v1.0.3 or earlier](Upgrading-from-v1.0.3-or-earlier)
+* [DB export and restore](DB-export-and-restore)
