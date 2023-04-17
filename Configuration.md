@@ -1,13 +1,14 @@
 Your environment is configured in the `.env` file in the project root directory, using your favorite text editor (vim, Notepad, emacs, etc).
 
-The .env file is slightly different for Docker and non-Docker setups.  Regardless, _most_ settings in the existing .env file should be fine as defaults.  If the `.env` file says "Don't change this", then ... please don't.
+The .env file is slightly different for Docker and non-Docker setups, so there are different `.env.example` files to use as templates.  _Most_ settings in these templates should be fine as defaults.  (If the `.env` file says "Don't change this", then ... please don't.)
 
 # Configuration
 
 ## Docker
 
-1. Create a directory for backups on your system somewhere (e.g., in ~/Dropbox/LuteBackup)
-2. Change `BACKUP_HOST_DIR` to that path.
+1. Copy the file `.env.docker.example` to `.env`
+2. Create a directory for backups on your system somewhere (e.g., in ~/Dropbox/LuteBackup)
+3. Change `BACKUP_HOST_DIR` to that path.
 
 Continue with "Common configuration" below.
 
@@ -15,8 +16,9 @@ _Note:_ The settings in this file are passed to the container when you do `docke
 
 ## Non-Docker
 
-1. Create a directory for backups on your system somewhere (e.g., ~/Dropbox/LuteBackup)
-2. change `BACKUP_DIR` to that path.
+1. Copy `.env.example` to `.env`.
+2. Create a directory for backups on your system somewhere (e.g., ~/Dropbox/LuteBackup)
+3. change `BACKUP_DIR` to that path.
 
 Continue with "Common configuration" below.
 
