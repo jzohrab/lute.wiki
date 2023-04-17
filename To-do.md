@@ -2,7 +2,7 @@ Nothing here is planned, no dates assigned or anything.  A laundry list of stuff
 
 # Features
 
-* IMPORTANT: **Anki exports**.  I want Lute to stay focussed as a reading app, but export to Anki is potentially a very useful feature.
+* IMPORTANT: **Anki exports**.  I want Lute to stay focussed as a reading app, but export to Anki is potentially a very useful feature.  See https://github.com/jzohrab/lute/issues/24.
 * statistics
 * tracking "words read" per day
 * import terms
