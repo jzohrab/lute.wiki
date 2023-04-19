@@ -2,9 +2,10 @@
 
 ## For users, the easy way
 
-1. [Stop](Starting-and-stopping) your current Lute instance, if it's running.
-2. Rename your current `lute_release` folder to `lute_release_old`
-3. Get the [latest GitHub release](https://github.com/jzohrab/lute/releases/latest), and put it in the same folder as your `lute_release_old` folder.
+1. Backup your existing Lute database.  On the Lute Home screen, click "Create backup."
+2. [Stop](Starting-and-stopping) your current Lute instance, if it's running.
+3. Rename your current `lute_release` folder to `lute_release_old`
+4. Get the [latest GitHub release](https://github.com/jzohrab/lute/releases/latest), and put it in the same folder as your `lute_release_old` folder.
 
 It should look like this:
 
@@ -15,7 +16,7 @@ It should look like this:
   lute_release.zip
 ```
 
-4. Unzip `lute_release.zip` to a new `lute_release` directory
+5. Unzip `lute_release.zip` to a new `lute_release` directory
 
 ```
 - <parent_folder>/
@@ -26,10 +27,12 @@ It should look like this:
      ...
 ```
 
-5. Move your personal files from `lute_release_old` to `lute_release`, replacing the existing files:
+5. **COPY** your personal files and folders from `lute_release_old` to `lute_release`, replacing the existing stuff:
 
 * files: `.env`
 * folder: `data` (containing the database and userimages)
+
+> Note: I suggest you *copy*, rather than just *move* files, because Lute upgrades often come with database schema updates.  In step 1, you already made a backup of your DB, but keeping your old Lute around until you've verified everything in the new setup means that it's easy to go back. (ps - I test and use Lute's features extensively before I release an upgrade -- I'm not a total code cowboy -- so I'm confident things will work on release.  That said, it's your data!)
 
 6. [Start](Starting-and-stopping) your new installation, and **verify that everything is OK!**
 7. Delete `lute_release_old`
