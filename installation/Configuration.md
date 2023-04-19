@@ -35,17 +35,11 @@ Lute provides a simple backup facility that creates copies your Sqlite database 
 Sample config section:
 
 ```
-# Enable automatic (and manual) backup via Lute? (yes/no)
 BACKUP_ENABLED=true
-
-# Where to put backups (folder must exist):
 BACKUP_DIR=/full/path/to/your/backup/folder
-
-# Run backups automatically (daily)?  (yes/no)
 BACKUP_AUTO=yes
-
-# Warn if backup hasn't been run in a week? (yes/no)
 BACKUP_WARN=yes
+BACKUP_COUNT=5
 ```
 
 **Note: be sure to remove the '#' at the start of each `BACKUP_` line to enable the key!** :-)
@@ -65,6 +59,12 @@ If this is set to `yes`, Lute will run the backup *from the Home page* every day
 ### BACKUP_WARN
 
 If this is set to `yes`, Lute will print a warning *on the Home page* if the last backup was run more than one week ago.  Again, this is only from the home page.
+
+### BACKUP_COUNT
+
+The number of automatic backup files to keep.  Backups are created with date-time stamp added (e.g. `lute_backup_2023-04-19_204452.db.gz`), and Lute only keeps the `BACKUP_COUNT` most recent backups.
+
+Note that this number is only used for automatic backups (if you have `BACKUP_AUTO` set to "yes" or "true").  For "manual" backups (where you click the link to create a backup from the Home page), you have to delete old files.
 
 # Config file format
 
