@@ -6,7 +6,7 @@ The .env file is slightly different for Docker and non-Docker setups, so there a
 
 ## Docker
 
-1. Copy the file `.env.docker.example` to `.env`
+1. Copy the contents of the file `.env.example.docker` to `.env`
 2. Create a directory for backups on your system somewhere (e.g., in ~/Dropbox/LuteBackup)
 3. Change `BACKUP_HOST_DIR` to that path.
 
