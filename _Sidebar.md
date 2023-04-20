@@ -11,6 +11,7 @@
   * [With Docker](Installation-using-docker)
   * [Without Docker](Installing-all-dependencies)
 * [Configuration](Configuration)
+* [Security](Security)
 * [Troubleshooting](Troubleshooting-Installation)
 
 ## Usage
