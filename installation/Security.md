@@ -1,3 +1,5 @@
+**This will be added in release 2.0.1**
+
 Lute doesn't have any security or user authentication, because during development I figured that users would be running it from a private folder on their personal machines.  For some people, that might not be good enough.
 
 # Add security
