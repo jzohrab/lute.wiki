@@ -24,7 +24,10 @@ Continue with "Common configuration" below.
 
 ## Common configuration
 
-You may want to change other `BACKUP_` entries in the `.env` file.  See the "Backup" config notes below.
+You may want to change other `BACKUP_` entries in the `.env` file.
+
+* See the "Backup" config notes below.
+* See [Security](Security) for some rudimentary security settings.
 
 # Config notes
 
