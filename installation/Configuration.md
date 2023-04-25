@@ -35,7 +35,7 @@ You may want to change other `BACKUP_` entries in the `.env` file.
 
 Lute provides a simple backup facility that creates copies your Sqlite database and all of your term images to a backup folder that you specify.
 
-Sample config section:
+Sample config section (for non-Docker users):
 
 ```
 BACKUP_ENABLED=true
@@ -54,6 +54,12 @@ This key is *required*.  Set `BACKUP_ENABLED=no` if you're handling your own bac
 ### BACKUP_DIR
 
 This is the *existing* directory where a gzipped database export, and copy of all of your images, will be sent.  Set this to something that is backed up, such as to a DropBox folder or similar.  For me on my mac, I have this set to `BACKUP_DIR=/Users/jeff/Dropbox/LuteBackup`.
+
+### BACKUP_HOST_DIR (Docker only)
+
+**For Docker users only**
+
+This is the *existing* directory where a gzipped database export, and copy of all of your images, will be sent.  Set this to something that is backed up, such as to a DropBox folder or similar.  This folder is mounted to the Docker container, so that the backup actually gets written onto your machine.
 
 ### BACKUP_AUTO
 
