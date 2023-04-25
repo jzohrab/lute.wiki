@@ -17,6 +17,7 @@
 ## Usage
 
 * [Starting and stopping Lute](Starting-and-stopping)
+* [Backup](Backup)
 * [Defining a language](Language-Setup)
 * [Reading with Lute](Reading)
 * [Parent terms](Parent-Terms)
