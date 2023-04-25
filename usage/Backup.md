@@ -1,4 +1,4 @@
-As described in [Configuration](Configuration), Lute can do simple backups of the database and images for you.
+As described in [Configuration](Configuration#backup), Lute can do simple backups of the database and images for you.
 
 There are two kinds of backups, "manual" and "automatic".  Both are placed in the folder you specify in your `.env` file.
 
