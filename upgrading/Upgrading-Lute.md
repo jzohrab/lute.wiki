@@ -51,11 +51,7 @@ You might need to [stop your current Lute](Starting-and-stopping), if it's runni
 
 If you set up Lute via `git clone`, pull the changes as usual (pull, fetch and merge, however you usually do it).
 
-# Clearing cache after the upgrade
-
-Lute may misbehave after you upgrade, so after you upgrade it's a good idea to clear the cache:
-
-Open up a Terminal window in your Lute root folder, and runn the following:
+If you upgrade in-place, you might need to clear the application cache.  Lute uses a framework called Symfony which caches code, and a `git pull` or whatever won't touch the cache.  In a Terminal window in your Lute root folder, run the following:
 
 ```
 php composer.phar dev:nukecache
