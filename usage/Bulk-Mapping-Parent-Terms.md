@@ -24,10 +24,11 @@ We have the following scenarios:
 
 If a term is automatically created, you'll see a small asterisk next to it when reading, and a small message will be included in its popup:
 
-TODO picture here
+> ![image](https://user-images.githubusercontent.com/1637133/236732831-94fc2209-4821-4580-8344-cb8615ac4586.png)
 
-That message and asterisk will disappear when you click on the term and click "Save", or just refresh the page.
+> ![image](https://user-images.githubusercontent.com/1637133/236732902-3feed1cf-6f18-4463-9882-7142388a23c0.png)
 
+That message and asterisk will disappear when you click on the term and either click "Save" or refresh the page.  (The action of viewing the form seems to me like the easiest way of "acknowledging" the automatically created term).
 
 ## The import mapping file
 
