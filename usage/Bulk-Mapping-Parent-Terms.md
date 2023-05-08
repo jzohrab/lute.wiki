@@ -1,0 +1,63 @@
+Lute supports [Parent Terms](Parent-Terms), and also supports a bulk mapping of Parent Terms to Terms, using an externally mapping file that you create and import.
+
+> Why would you want this?  In my experience reading extensively with Lute, I am usually familiar with words, but it is _very_ nice having the previously-entered information for their Parent Terms.  As I read, I often find myself interrupting myself to just map terms to parent terms.  Of course, this mapping is completely optional, and sometimes I don't do it ... but having this automatically taken care of is pretty nice.
+
+On the Home page, the link "Import Parent Term mapping" takes you to a page with links to export a file that you can use to create your mapping file, and to import this mapping file.  You may want to run through this process for every large new text or book that you import, so that you can focus on the **really new stuff** in that text.
+
+## What mapping does
+
+When the file is imported, Terms and Parents are created and associated as needed, depending on the Terms currently in your Lute database.  For example, given a mapping file:
+
+```
+dogs    dog
+```
+
+We have the following scenarios:
+
+| Scenario | Result |
+| --- | --- |
+| Both "dogs" and "dog" exist, but "dogs" doesn't have a Parent Term | "dog" is assigned as the Parent Term for "dogs" |
+| "dogs" exists, but "dog" doesn't | "dog" is _automatically created_, and assigned as the Parent Term for "dogs" |
+| "dogs" does not exist, but "dog" does | "dogs" is _automatically created_, and "dog" is assigned as its Parent Term |
+| Both "dogs" and "dog" exist, but "dogs" already has a Parent Term | nothing happens |
+| Neither "dogs" nor "dog" exist | nothing happens |
+
+If a term is automatically created, you'll see a small asterisk next to it when reading, and a small message will be included in its popup:
+
+TODO picture here
+
+That message and asterisk will disappear when you click on the term and click "Save", or just refresh the page.
+
+
+## The import mapping file
+
+A mapping file is a list of records, of format `term <TAB> parent-term`.  A sample import file for English would look like this:
+
+```
+cats     cat
+kitten   cat
+dogs     dog
+```
+
+## Generating an import file
+
+When you click on the "export" link from the "Import Parent Term" page, a file is generated for you (e.g. `/data/parents/terms_3.txt`).  You can pull this into a spreadsheet and fill in the parent in a new column.
+
+Optionally, if you have Python 3.11 installed, and your language is one of the 60+ languages supported by the Stanford Stanza library (see https://stanfordnlp.github.io/stanza/available_models.html), you can use [LuteLemma](https://github.com/jzohrab/LuteLemma) to convert this exported file to a mapping file.
+
+## Why isn't this automatically built in to Lute?
+
+Great question.  The process of mapping terms to a root form is non-trivial, and the current implementation in Lute is not seamless (though it works!).  The current implementation was driven by the following technical considerations:
+
+When coming up with the current process and implementation, I considered the following technical issues:
+
+- **performance** - Lemmatization is a potentially tricky operation, requiring either a lot of space or a lot of time.  My current thought is that keeping it out of Lute ensures that Lute is responsive during regular use, and that you can choose when you want to run this expensive operation.
+- **availability** - lemmatization tools available appear to depend on the language (I'm not completely sure about this).  I can't reliably code for what I don't understand. :-)
+- **complexity** - Mapping words to their parents is easy, but not trivial, if you get me.
+
+Beyond tech, there were a few other things I had in mind:
+
+- **philosophy** - Lute is as much for learning as it is for reading.  I believe that taking the time to look up words, find the best definition, and write it down, is part of the process of learning.  I'm not _certain_, but sometimes it feels like _not_ having everything be automatic is useful.
+- **necessity**: mapping to root terms is perhaps only needed once you reach a certain level in reading.
+
+Of course, everything is in flux, and as I use this feature more myself, I may change my approach.

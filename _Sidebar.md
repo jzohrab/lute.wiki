@@ -21,6 +21,7 @@
 * [Defining a language](Language-Setup)
 * [Reading with Lute](Reading)
 * [Parent terms](Parent-Terms)
+* [Bulk mapping parent terms](Bulk-Mapping-Parent-Terms)
 * [Importing web pages](Importing-Web-Pages)
 * [Key bindings while reading](Keybindings)
 * [Customizing styles](Customizing-Styles)
