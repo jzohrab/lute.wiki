@@ -1,4 +1,4 @@
-| ![lute](https://github.com/jzohrab/lute/assets/1637133/9981b078-8c93-4b08-ac0f-37aed93f4579) | LUTE (Learning Using Texts) is a standalone web application that you install on your computer and read texts with. |
+LUTE (Learning Using Texts) is a standalone web application that you install on your computer and read texts with.
 
 A _very_ short gif demo:
 
