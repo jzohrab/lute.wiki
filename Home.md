@@ -1,5 +1,7 @@
 ![lute](https://user-images.githubusercontent.com/1637133/213585077-63c1ae07-2455-4b0a-a54c-2e486d2a9b75.png)
 
+![lute](https://github.com/jzohrab/lute/assets/1637133/9981b078-8c93-4b08-ac0f-37aed93f4579)
+
 Welcome to the Lute wiki!
 
 LUTE (Learning Using Texts) is a standalone web application that you install on your computer and read texts with.  Below is a _very_ short gif demo:
