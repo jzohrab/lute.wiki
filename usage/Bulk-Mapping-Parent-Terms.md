@@ -48,6 +48,20 @@ When you click on one of the "export" links from the "Import Parent Term" page, 
 
 Optionally, if you have Python 3.11 installed, and your language is one of the 60+ languages supported by the Stanford Stanza library (see https://stanfordnlp.github.io/stanza/available_models.html), you can use [LuteLemma](https://github.com/jzohrab/LuteLemma) to convert this exported file to a mapping file.
 
+## Two kinds of exports
+
+The "map Parent Terms" page has two kinds of exports:
+
+* "language": only exports known terms without parents.
+* "book": export unknown terms in a book.
+
+My current usage recommendation:
+
+* Run the "language" export once in a while to help set up your term mappings for books you've already read or terms you've created.
+* Run the "book" export when you import a new book into Lute.
+
+Use these exported files to create your import file.
+
 ## Why isn't this automatically built in to Lute?
 
 Great question.  The process of mapping terms to a root form is non-trivial, and the current implementation in Lute is not seamless (though it works!).  The current implementation was driven by the following technical considerations:
