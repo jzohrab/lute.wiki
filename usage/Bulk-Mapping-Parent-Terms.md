@@ -1,3 +1,5 @@
+> **This will be released with Lute v2.0.2, it is currently in the `develop` branch.**
+
 Lute supports [Parent Terms](Parent-Terms), and also supports a bulk mapping of Parent Terms to Terms, using an externally mapping file that you create and import.
 
 > Why would you want this?  In my experience reading extensively with Lute, I am usually familiar with words, but it is _very_ nice having the previously-entered information for their Parent Terms.  As I read, I often find myself interrupting myself to just map terms to parent terms.  Of course, this mapping is completely optional, and sometimes I don't do it ... but having this automatically taken care of is pretty nice.
@@ -9,18 +11,18 @@ On the Home page, the link "Import Parent Term mapping" takes you to a page with
 When the file is imported, Terms and Parents are created and associated as needed, depending on the Terms currently in your Lute database.  For example, given a mapping file:
 
 ```
-dogs    dog
+dog    dogs
 ```
 
 We have the following scenarios:
 
-| Scenario | Result |
-| --- | --- |
-| Both "dogs" and "dog" exist, but "dogs" doesn't have a Parent Term | "dog" is assigned as the Parent Term for "dogs" |
-| "dogs" exists, but "dog" doesn't | "dog" is _automatically created_, and assigned as the Parent Term for "dogs" |
-| "dogs" does not exist, but "dog" does | "dogs" is _automatically created_, and "dog" is assigned as its Parent Term |
-| Both "dogs" and "dog" exist, but "dogs" already has a Parent Term | nothing happens |
-| Neither "dogs" nor "dog" exist | nothing happens |
+| Child term "dogs" exists? | Scenario | Result |
+| --- | --- | --- |
+| Yes | If "dogs" doesn't have a Parent Term, and "dog" exists | "dog" is assigned as the Parent Term for "dogs" |
+| Yes | If "dogs" doesn't have a Parent Term, and "dog" doesn't exist | "dog" is _automatically created_, and assigned as the Parent Term for "dogs" |
+| Yes | If "dogs" already has a Parent Term | nothing happens |
+| No | If "dog" exists | "dogs" is _automatically created_, and "dog" is assigned as its Parent Term |
+| No | If "dog" does not exist | nothing happens |
 
 If a term is automatically created, you'll see a small asterisk next to it when reading, and a small message will be included in its popup:
 
@@ -32,17 +34,17 @@ That message and asterisk will disappear when you click on the term and either c
 
 ## The import mapping file
 
-A mapping file is a list of records, of format `term <TAB> parent-term`.  A sample import file for English would look like this:
+A mapping file is a list of records, of format `parent-term <TAB> term`.  A sample import file for English would look like this:
 
 ```
-cats     cat
-kitten   cat
-dogs     dog
+cat      cats
+cat      kitten
+dog      dogs
 ```
 
 ## Generating an import file
 
-When you click on the "export" link from the "Import Parent Term" page, a file is generated for you (e.g. `/data/parents/terms_3.txt`).  You can pull this into a spreadsheet and fill in the parent in a new column.
+When you click on one of the "export" links from the "Import Parent Term" page, a file is generated for you (e.g. `/data/parents/terms_3.txt`).  You can pull this into a spreadsheet and fill in the parent in a new column.
 
 Optionally, if you have Python 3.11 installed, and your language is one of the 60+ languages supported by the Stanford Stanza library (see https://stanfordnlp.github.io/stanza/available_models.html), you can use [LuteLemma](https://github.com/jzohrab/LuteLemma) to convert this exported file to a mapping file.
 
