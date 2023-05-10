@@ -48,17 +48,16 @@ When you click on one of the "export" links from the "Import Parent Term" page, 
 
 Optionally, if you have Python 3.11 installed, and your language is one of the 60+ languages supported by the Stanford Stanza library (see https://stanfordnlp.github.io/stanza/available_models.html), you can use [LuteLemma](https://github.com/jzohrab/LuteLemma) to convert this exported file to a mapping file.
 
-## Two kinds of exports
+## Exporting "books" vs "language"
 
 The "map Parent Terms" page has two kinds of exports:
 
-* "language": only exports known terms without parents.
 * "book": export unknown terms in a book.
+* "language": only exports known terms without parents.
 
-My current usage recommendation:
+My current usage recommendation is to only export new "books" to try to map unknown words to existing Terms that you've defined while reading prior books.  This clears up some terms during your reading and hopefully makes reading more productive.
 
-* Run the "language" export once in a while to help set up your term mappings for books you've already read or terms you've created.
-* Run the "book" export when you import a new book into Lute.
+Full "language" exports, for setting up relationships in existing words, is useful, but it could also be a low-value-yield activity.  It's interesting, but I don't know if it will help you read more better faster.  Perhaps try exporting and see if there are any interesting word parent assignments that you really want.
 
 Use these exported files to create your import file.
 
