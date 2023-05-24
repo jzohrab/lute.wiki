@@ -4,6 +4,7 @@
 * Install [composer](https://getcomposer.org/download/).
 * Clone the repo
 * Install dependencies: `composer install --dev`
+* Install Panther drivers: `vendor/bin/bdi detect drivers`
 * Configure your .env file and .env.test files
 
 ## Branches
@@ -42,6 +43,11 @@ composer test tests/src/Repository/TextRepository_Test.php
 # Tests marked with '@group xxx'
 composer test:group xxx
 ```
+
+Tests are in the `tests` directory:
+
+* `tests/src`: unit and integration-style tests (that hit the db and wipe data)
+* `tests/accept`: browser-level acceptance tests using Panther
 
 ## Useful composer commands during dev
 
