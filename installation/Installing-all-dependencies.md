@@ -6,7 +6,7 @@ To run Lute, you need at least the following:
 * Sqlite
 * MeCab (for people studying Japanese)
 
-(All of these components are included in the Docker image, so it might be easier to 
+> All of these components are included in the Docker image, so it might be easier to [run Lute using Docker](Installation-using-docker) -- but sometimes, e.g. for Windows, getting Docker working can be challenging.
 
 Steps for installing these components are given below.
 
