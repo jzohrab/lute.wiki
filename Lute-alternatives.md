@@ -25,9 +25,9 @@ More geeky reasons, yet still important to me:
 
 I believe that Lute is a useful contribution to the language-learning-software landscape.  It implements the core features of LWT in a fraction of the size of the LWT codebase, using modern PHP tools, and with automated tests for stability.  This might not mean much to regular peeps who just want to learn languages. :-)  At least, at the moment ...  But if you are into software, like the idea of LWT, and want to contribute to an open-source project, I believe that Lute is a compelling place to start.
 
-I am currently using Lute to read texts in Spanish, and it works great.  It should work very well for other left-to-right languages like French, German, English, Italian, etc.
+I am currently using Lute to read texts in Spanish, and it works great.  It should work very well for other left-to-right languages like French, German, English, Italian, etc, and can handle Japanese and classical Chinese.
 
 ### Why might you **not** use Lute?
 
 * Currently, Lute is an MVP, and many LWT features were removed for the MVP (see the [Development To-Do list](https://github.com/jzohrab/lute/wiki/To-do) ).  If that's a dealbreaker, Lute's not for you.
-* Like LWT, Lute is currently the work of just one guy ... me.  And it has a user base of one ... also me.  I'll answer questions and fix issues as I can, but it's _currently_ just me working on this project.
+* Like LWT, Lute is currently the work of just one guy -- me -- with a small user base because it's new.
