@@ -1,0 +1,25 @@
+On the Terms page (Home > Terms), Lute lists all the terms you've defined.
+
+# Searching
+
+You can search for terms using the "Search" text box.  You can use the special characters "^" and "$" to mark the start and end of strings, respectively.  This is useful when searching for terms with similar root forms.
+
+Examples:
+
+| Search | Returns |
+| --- | --- |
+| at | **at**, **at**tack, c**at** |
+| ^at | **at**, **at**tack |
+| at$ | **at**, c**at** |
+
+# Filtering
+
+Lute shows all terms you've created, except for ones you've marked as "Ignored".
+
+Sometimes it's useful to filter terms further.  The green plus sign next to "Filters" reveals extra filters you can apply.  For example, the filter below only includes parent terms created in the last 4 days up to "Learn (3)" status:
+
+Filters are applied _before_ the "Search" text is applied.
+
+# Bulk assigning parents
+
+You can also bulk-assign a parent to selected terms, as described in [Bulk assigning parents](Parent-Terms#bulk-assigning-parents).

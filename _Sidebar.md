@@ -20,6 +20,7 @@
 * [Backup](Backup)
 * [Defining a language](Language-Setup)
 * [Reading with Lute](Reading)
+* [Listing terms](Term-Listing)
 * [Parent terms](Parent-Terms)
 * [Bulk mapping parent terms](Bulk-Mapping-Parent-Terms)
 * [Importing web pages](Importing-Web-Pages)
