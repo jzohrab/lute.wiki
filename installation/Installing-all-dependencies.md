@@ -1,5 +1,3 @@
-# Installing all dependencies
-
 To run Lute, you need at least the following:
 
 * PHP v8.1 (minimum)
@@ -10,17 +8,22 @@ To run Lute, you need at least the following:
 
 Steps for installing these components are given below.
 
-## Verifying components
+- [Components](#components)
+  * [PHP](#php)
+    + [Windows](#windows)
+    + [Mac](#mac)
+  * [Sqlite](#sqlite)
+    + [Windows](#windows-1)
+    + [Mac](#mac-1)
+  * [MeCab](#mecab)
+    + [Mac](#mac-2)
+    + [Windows](#windows-2)
+    + [Linux](#linux)
+    + [Testing your MeCab installation](#testing-your-mecab-installation)
+- [Verifying components](#verifying-components)
+- [Other options are possible](#other-options-are-possible)
 
-Open up a command prompt, and type the following (the `$` is my shell prompt):
-
-```
-$ php --version
-$ sqlite3 --version
-$ mecab --version  # if installed
-```
-
-If either of these say anything like "command not found", it's not installed correctly.
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # Components
 
@@ -104,7 +107,18 @@ $ mecab
 もも    名詞,一般,*,*,*,*,もも,モモ,モモ
 ```
 
----
+# Verifying components
+
+Open up a command prompt, and type the following (the `$` is my shell prompt):
+
+```
+$ php --version
+$ sqlite3 --version
+$ mecab --version  # if installed
+```
+
+If either of these say anything like "command not found", it's not installed correctly.
+
 
 # Other options are possible
 
