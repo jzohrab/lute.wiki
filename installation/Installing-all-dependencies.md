@@ -20,6 +20,9 @@ Steps for installing these components are given below.
     + [Windows](#windows-2)
     + [Linux](#linux)
     + [Testing your MeCab installation](#testing-your-mecab-installation)
+- [Extra dependencies (appears to vary by platform)](#extra-dependencies--appears-to-vary-by-platform-)
+  * [Ubuntu 22.04.2(LTS)](#ubuntu-22042-lts-)
+  * [Windows](#windows-3)
 - [Verifying components](#verifying-components)
 - [Other options are possible](#other-options-are-possible)
 
@@ -106,6 +109,19 @@ $ mecab
 も    助詞,係助詞,*,*,*,*,も,モ,モ
 もも    名詞,一般,*,*,*,*,もも,モモ,モモ
 ```
+
+# Extra dependencies (appears to vary by platform)
+
+> _If you have to do extra stuff to get Lute to work on your system, please let me know here or in the Discord.  Thanks!_
+
+## Ubuntu 22.04.2(LTS)
+
+* Install extra libraries: `apt-get update; apt-get install php-mbstring php-xml php-sqlite3`
+* Change php.ini, uncomment the line `;extension=mbstring`
+
+## Windows
+
+I _believe_ that Windows requires another PHP Sqlite driver or extra configuration, but am not certain.  Ref https://www.php.net/manual/en/sqlite3.installation.php
 
 # Verifying components
 
