@@ -1,5 +1,3 @@
-# Installing all dependencies
-
 To run Lute, you need at least the following:
 
 * PHP v8.1 (minimum)
@@ -10,17 +8,25 @@ To run Lute, you need at least the following:
 
 Steps for installing these components are given below.
 
-## Verifying components
+- [Components](#components)
+  * [PHP](#php)
+    + [Windows](#windows)
+    + [Mac](#mac)
+  * [Sqlite](#sqlite)
+    + [Windows](#windows-1)
+    + [Mac](#mac-1)
+  * [MeCab](#mecab)
+    + [Mac](#mac-2)
+    + [Windows](#windows-2)
+    + [Linux](#linux)
+    + [Testing your MeCab installation](#testing-your-mecab-installation)
+- [Extra dependencies (appears to vary by platform)](#extra-dependencies-appears-to-vary-by-platform)
+  * [Ubuntu 22.04.2(LTS)](#ubuntu-22042-lts)
+  * [Windows](#windows-3)
+- [Verifying components](#verifying-components)
+- [Other options are possible](#other-options-are-possible)
 
-Open up a command prompt, and type the following (the `$` is my shell prompt):
-
-```
-$ php --version
-$ sqlite3 --version
-$ mecab --version  # if installed
-```
-
-If either of these say anything like "command not found", it's not installed correctly.
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # Components
 
@@ -104,7 +110,31 @@ $ mecab
 もも    名詞,一般,*,*,*,*,もも,モモ,モモ
 ```
 
----
+# Extra dependencies (appears to vary by platform)
+
+> _If you have to do extra stuff to get Lute to work on your system, please let me know here or in the Discord.  Thanks!_
+
+## Ubuntu 22.04.2(LTS)
+
+* Install extra libraries: `apt-get update; apt-get install php-mbstring php-xml php-sqlite3`
+* Change php.ini, uncomment the line `;extension=mbstring`
+
+## Windows
+
+I _believe_ that Windows requires another PHP Sqlite driver or extra configuration, but am not certain.  Ref https://www.php.net/manual/en/sqlite3.installation.php
+
+# Verifying components
+
+Open up a command prompt, and type the following (the `$` is my shell prompt):
+
+```
+$ php --version
+$ sqlite3 --version
+$ mecab --version  # if installed
+```
+
+If either of these say anything like "command not found", it's not installed correctly.
+
 
 # Other options are possible
 
