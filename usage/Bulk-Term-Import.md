@@ -47,12 +47,12 @@ language,term,translation,parent,status,tags,pronunciation
 Spanish,gatos,cat,gato,W,,
 ```
 
-This creates the term "gatos", and also creates the term "gato" and sets it as the parent for "gatos" (the plural form).
+This would create the term "gatos" (status = Well Known), and also the term "gato", setting "gato" as the parent for "gatos" (the plural form).
 
 Parent records may be useful, for example, if you're learning conjugations of irregular verbs.
 
 # Creating CSV files
 
-The easiest way to create properly-formatted CSV files is probably through something like Google Sheets.  Create a sheet with the correct headings.  You can enter carriage returns into a given cell using something like Shift-Return, or Ctrl-Return ... depending on your system.  Then export that as as CSV.
+The easiest way to create properly-formatted CSV files is probably through something like Google Sheets.  Create a sheet with the correct headings.  You can enter carriage returns into a given cell using something like Shift-Return, or Ctrl-Return ... depending on your system.  Then export that as a CSV using File > Download > Comma Separated Values.
 
-Using Google Sheets, you might also be able to get some basic translations.  For example, if I have "colima" in cell A10, the formula `=GOOGLETRANSLATE(A10,"es", "en")` returns "hill".
+Using Google Sheets, you might also be able to get some _basic_ translations.  For example, if I have "colima" in cell B2, the formula `=GOOGLETRANSLATE(B2,"es", "en")` in cell B3 would give "hill".
