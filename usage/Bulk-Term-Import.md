@@ -5,7 +5,10 @@ If you have existing vocabulary lists, you can bulk import new Terms into Lute w
 # CSV File Format
 
 * The CSV file should be properly formatted; i.e., carriage returns in fields are allowed, but the field should be enclosed in quotes.
-* The first line of the CSV file **must** have the field headings: `language, term, translation, parent, status, tags, pronunciation`
+* The first line of the CSV file **must** have the field headings: `language, term`
+* The first line of the CSV file may also have any of these headings: `translation, parent, status, tags, pronunciation`
+* Fields can be in any order.
+* An error is raised if the file contains other headings.
 
 ## Field notes
 
@@ -50,6 +53,11 @@ Spanish,gatos,cat,gato,W,,
 This would create the term "gatos" (status = Well Known), and also the term "gato", setting "gato" as the parent for "gatos" (the plural form).
 
 Parent records may be useful, for example, if you're learning conjugations of irregular verbs.
+
+### ex. 4 - translation only
+
+language,term,translation
+Spanish,gatos,cat
 
 # Creating CSV files
 
