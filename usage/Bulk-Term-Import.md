@@ -56,8 +56,10 @@ Parent records may be useful, for example, if you're learning conjugations of ir
 
 ### ex. 4 - translation only
 
+```
 language,term,translation
 Spanish,gatos,cat
+```
 
 # Creating CSV files
 
