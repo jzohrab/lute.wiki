@@ -2,7 +2,7 @@ Lute supports [Parent Terms](Parent-Terms), and also supports a bulk mapping of 
 
 > Why would you want this?  In my experience reading extensively with Lute, I am usually familiar with words, but it is _very_ nice having the previously-entered information for their Parent Terms.  As I read, I often find myself interrupting myself to just map terms to parent terms.  Of course, this mapping is completely optional, and sometimes I don't do it ... but having this automatically taken care of is pretty nice.
 
-On the Home page, the link "Import Parent Term mapping" takes you to a page with links to export a file that you can use to create your mapping file, and to import this mapping file.  You may want to run through this process for every large new text or book that you import, so that you can focus on the **really new stuff** in that text.
+On the Home page, the link "Parent Term mapping" takes you to a page with links to export a file that you can use to create your mapping file, and to import this mapping file.  You may want to run through this process for every large new text or book that you import, so that you can focus on the **really new stuff** in that text.
 
 ## What mapping does
 
@@ -42,7 +42,7 @@ dog      dogs
 
 ## Generating an import file
 
-When you click on one of the "export" links from the "Import Parent Term" page, a file is generated for you (e.g. `/data/parents/terms_3.txt`).  You can pull this into a spreadsheet and fill in the parent in a new column.
+When you click on one of the "export" links from the "Parent Term mapping" page, a file is generated for you (e.g. `/data/parents/terms_3.txt`).  You can pull this into a spreadsheet and fill in the parent in a new column.
 
 Optionally, if you have Python 3.11 installed, and your language is one of the 60+ languages supported by the Stanford Stanza library (see https://stanfordnlp.github.io/stanza/available_models.html), you can use [LuteLemma](https://github.com/jzohrab/LuteLemma) to convert this exported file to a mapping file.
 
