@@ -6,15 +6,22 @@
 
 | Key         | Action                                                           |
 |----------------|---------------------------------------------------------------------|
-| Return         | Move to next unknown word   |
-| Right          | Move to next word                                                   |
-| Right + Shift  | Move to next unknown or learning word (skip known and ignored)      |
-| Left           | Move to previous word                                               |
-| Left + Shift   | Move to previous unknown or learning word (skip known and ignored)  |
-| Home           | Move to first word  |
-| End            | Move to last word   |
-| Esc            | Reset marked term(s)                                                |
-| T              | Translate the sentence of the selected word   |
+| `Right`        | Move to next word                                                   |
+| `Shift` + `Right` | Move to next unknown or learning word (skip known and ignored)      |
+| `Left`           | Move to previous word                                               |
+| `Shift` + `Left`  | Move to previous unknown or learning word (skip known and ignored)  |
+| `Home`           | Move to first word  |
+| `End`            | Move to last word   |
+| `Esc`            | Reset marked term(s)                                                |
+
+
+## Misc actions
+
+| Key         | Action                                           |
+|----------------|-----------------------------------------------|
+| `t`             | Translate the sentence of the selected word   |
+| `c`             | Copy the sentence of the currently selected word to the clipboard |
+| `Shift` + `c`   | Copy the paragraph of the currently selected word to the clipboard |
 
 
 ## Updating status
