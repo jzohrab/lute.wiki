@@ -1,4 +1,4 @@
-> **Currently under development as part of [issue 43](https://github.com/jzohrab/lute/issues/43), will be released in Lute v2.0.6**
+> Feature initially released in v2.0.6
 
 If you have existing vocabulary lists, you can bulk import new Terms into Lute with a properly-formatted CSV file.  This is only for importing new Terms into Lute, existing Terms are not changed.
 
