@@ -41,15 +41,7 @@
 * [500 internal server error](500-Internal-Server-Error)
 * [Error logs](Error-logs)
 
-# Misc
-
-* [... other stuff](Misc-docs)
-
 ---
 
-# Developers
+[Other misc docs](Misc-docs) / [Docs for developers](Developing-Lute)
 
-* [Development](Development)
-* [Making a release](Making-a-release)
-* [How Lute stores data](How-Lute-stores-data) (and querying the db manually)
-* [To-do](To-do)
