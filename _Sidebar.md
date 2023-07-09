@@ -42,5 +42,5 @@
 * [Error logs](Error-logs)
 
 <br/>
-<sub>[Other misc docs](Misc-docs) / [Docs for developers](Developing-Lute)</sub>
+[Other misc docs](Misc-docs) / [Docs for developers](Developing-Lute)
 
