@@ -41,7 +41,6 @@
 * [500 internal server error](500-Internal-Server-Error)
 * [Error logs](Error-logs)
 
----
-
-[Other misc docs](Misc-docs) / [Docs for developers](Developing-Lute)
+<br/>
+<sub>[Other misc docs](Misc-docs) / [Docs for developers](Developing-Lute)</sub>
 
