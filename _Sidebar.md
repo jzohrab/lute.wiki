@@ -15,6 +15,10 @@
 
 ## Configuration
 
+* [The .env file](Lute-configuration-file)
+* [Backup](Backup)
+* [Security](Security)
+
 ## Usage
 
 * [Starting and stopping Lute](Starting-and-stopping)
