@@ -22,7 +22,7 @@
 ## Usage
 
 * [Starting and stopping Lute](Starting-and-stopping)
-* [Backup](Backup)
+* [Backups](Creating-backups)
 * [Defining a language](Language-Setup)
 * [Reading with Lute](Reading)
 * [Listing terms](Term-Listing)
