@@ -5,7 +5,6 @@ Nothing here is planned, no dates assigned or anything.  A laundry list of stuff
 * IMPORTANT: **Anki exports**.  I want Lute to stay focussed as a reading app, but export to Anki is potentially a very useful feature.  See https://github.com/jzohrab/lute/issues/24.
 * statistics
 * tracking "words read" per day
-* manage text tags
 * bulk translation (?)
 * archive language.  (Deleting would lose all texts, so just archive the language and all its texts, and have option to re-activate).
 * Playing media in /public/media or from other sources.
@@ -15,8 +14,6 @@ See "features from LWT not ported into Lute" below for other things.
 ## Small-ish features to add at any point
 
 * Command-line job to fix bad multiword expressions.  See devscripts/verify_mwords.sql for a starting point.
-* Check text length constraint - 65K too long.
-* Fix docs for exporting a DB backup, skip triggers (trigger in dumpfile was causing mysql to fail on import)
 * Language "reparse texts" on language change - could accomplish this by deleting all texttokens for that language, b/c texts are parsed on demand
 
 # Work for project stability, addressing tech debt
@@ -25,7 +22,7 @@ This section is a bunch of big ideas, and if Lute gets popular they may be worth
 
 ## Add more BDD testing
 
-Some tests are done using Panther, in `tests/acceptance`.  More could be done :-) but it's a good start.  There's an open issue for the acceptance tests.
+Lute has some acceptance tests `tests/acceptance` driving browser-level tests, which is great.  More could be done :-) but it's a good start.  There's an open issue for the acceptance tests.
 
 ## Clarify architecture
 
@@ -37,6 +34,14 @@ On the other hand, there are a few `Domain` half-baked ideas that are definitely
 * `Repository/ReadingRepository.php` - used by the `ReadingFacade`
 * `Domain/RomanceLanguageParser.php` - for parsing text
 
+## Clearer API vs front-end separation
+
+Currently Lute's approach uses a fairly basic Symfony model-controller-view, but _maybe_ separating out an API layer would provide some interesting benefits.  Not sure yet.
+
+## Migrate to ... Python?
+
+Obviously this is a massive suggestion, requiring pretty much a full rewrite of everything.  But Lute has simplified a lot of things along the way as it has matured ... so perhaps this isn't as stupid an idea as it sounds.  The _SOLE REASON_ to even consider this is that it could _potentially_ simplify installation for users, but even that is not a given!
+
 # Features from LWT not ported into Lute
 
 A bunch of LWT features were removed for the initial launch of Lute.  All of the code was scrapped, as it was not manageable.  (That's my judgement as a former professional software guy.)
@@ -45,7 +50,7 @@ These features *might* be re-introduced after the MVP is done.  I say *might* be
 
 | Feature | Notes |
 | --- | --- |
-| Chinese, and right-to-left languages | (Japanese parsing is included in Lute, if you have MeCab installed.)  Chinese, and right-to-left languages like Hebrew, are currently not supported, because I didn't have good test cases for those languages. |
+| Right-to-left languages | (Japanese parsing is included in Lute, if you have MeCab installed.)  Right-to-left languages like Hebrew, are currently not supported, because I didn't have good test cases for those languages.  EDIT: one user checked it out and said that Lute appears to work for Hebrew ... but I haven't verified that! |
 | Anki-like testing | The current LWT testing code isn't the best, and needs a massive rethink and re-architecture.  It assumes that it should just potentially test everything.  I should be able to select the terms I want to test, especially parent terms that implicitly include many child sentences.  In addition, I question whether Anki testing falls within the primary use-case of Lute, which is just to get you reading. |
 | multi-word edit screen | i.e. `/edit_words.php` - to be replaced by a datatables-type view. |
 | bulk translation | A good idea, but the code was pretty rough. |
