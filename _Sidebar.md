@@ -5,14 +5,15 @@
 
 # Users
 
-## Installation
+## Getting Started
 
-* [Overview](Installation-overview)
-  * [With Docker](Installation-using-docker)
-  * [Without Docker](Installing-all-dependencies)
-* [Configuration](Configuration)
-* [Security](Security)
+* [Running Lute using Docker](Getting-Started)
+  * [Setting up Docker](Setting-up-Docker)
+* [Running Lute without Docker](Getting-started-without-Docker)
+  * [Setting up the environment](Installing-dependencies)
 * [Troubleshooting](Troubleshooting-Installation)
+
+## Configuration
 
 ## Usage
 
