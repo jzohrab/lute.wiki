@@ -23,6 +23,7 @@
 * [Backups](Creating-backups)
 * [Defining a language](Language-Setup)
 * [Reading with Lute](Reading)
+  * [Overlapping Terms](Overlapping-Terms)
 * [Listing terms](Term-Listing)
 * [Parent terms](Parent-Terms)
 * [Bulk mapping parent terms](Bulk-Mapping-Parent-Terms)

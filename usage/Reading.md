@@ -1,6 +1,4 @@
-# Reading
-
-Lute comes with a tutorial demo, so you can try it out yourself ... but here's a very brief overview of the key features:
+Lute comes with a Tutorial demo, so you can try it out yourself ... but here's a very brief overview of the key features:
 
 When you first open a text, it will look something like this:
 
