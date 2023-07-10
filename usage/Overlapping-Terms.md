@@ -1,3 +1,5 @@
+> Feature initially released in v2.0.7
+
 Sometimes Terms you define may "overlap", so Lute displays those with an extra indicator.
 
 For example, suppose you're studying Spanish, and you have defined two Terms: "tengo un gato", and "un gato bueno y gordo".  If you were reading a book with text "Tengo un gato bueno y gordo.", Lute displays that like this:
