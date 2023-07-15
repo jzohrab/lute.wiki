@@ -16,6 +16,7 @@
 * [The .env file](Lute-configuration-file)
 * [Backup](Backup)
 * [Security](Security)
+* [Customizing styles](Customizing-Styles)
 
 # Usage
 
@@ -31,7 +32,6 @@
 * [Bulk mapping parent terms](Bulk-Mapping-Parent-Terms)
 * [Bulk term import](Bulk-Term-Import)
 * [Importing web pages](Importing-Web-Pages)
-* [Customizing styles](Customizing-Styles)
 
 # Upgrading
 
