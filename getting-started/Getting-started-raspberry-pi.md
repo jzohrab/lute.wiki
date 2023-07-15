@@ -1,8 +1,8 @@
+_The content of this document was stolen with permission from comments made in [GitHub](https://github.com/jzohrab/lute/issues/54).  Thank you @99MengXin!_
+
 From https://www.raspberrypi.org/:
 
 > The Raspberry Pi is a low cost, credit-card sized computer that plugs into a computer monitor or TV, and uses a standard keyboard and mouse.
-
-_Note: The content of this document was stolen with permission from comments made in [GitHub](https://github.com/jzohrab/lute/issues/54).  Thank you @99MengXin!_
 
 
 ## Platform
@@ -23,6 +23,7 @@ You need docker first, and it's super easy. [Install Docker Engine on Debian | D
 curl -fsSL https://get.docker.com -o get-docker.sh
 sudo sh get-docker.sh
 ```
+
 ## Lute Installation
 
 Follow step by step, and you will not get lost. 🙂

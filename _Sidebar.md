@@ -11,6 +11,7 @@
   * [Setting up the environment](Installing-dependencies)
 * Getting started on other systems
   * [Raspberry Pi](Getting-started-raspberry-pi)
+  * [MAMP on a Mac](Getting-started-mac-mamp)
 * [Troubleshooting](Troubleshooting-Installation)
 
 # Configuration
