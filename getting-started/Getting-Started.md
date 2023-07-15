@@ -1,6 +1,6 @@
 The easiest way to get started using Lute is with Docker.  See [Setting up Docker](Setting-up-Docker) if you don't have Docker on your system yet.
 
-> Unfortunately, Docker is not available for some systems, including various versions of Windows.  If you can't use Docker, [click here](Getting-started-without-Docker) for alternate installation instructions.
+> Unfortunately, Docker is not available for some systems, including various versions of Windows.  If you can't use Docker, [click here](Getting-started-without-Docker) for alternate installation instructions, or see the other links for getting started on other systems.
 
 1. Create a directory anywhere on your machine and download and unzip the [latest release](https://github.com/jzohrab/lute/releases) to that folder (I'll call this the "lute_release" folder) 
 2. Create a backup directory anywhere on your machine (I'll call this the "lute_backup" folder)
