@@ -1,4 +1,4 @@
-_The content of this document was stolen with permission from Discord -- thanks @quopquaoi! _
+_The content of this document was stolen with permission from Discord -- thanks @quopquaoi! He also made a [YouTube video](https://youtu.be/oAgexANbU0Q) demonstrating these steps._
 
 If you have a Mac, you can run Lute within MAMP.  Apparently, MAMP also works with Windows, though I haven't tried it.  From the site: "MAMP is a free, local server environment that can be installed under macOS and Windows with just a few clicks."
 
