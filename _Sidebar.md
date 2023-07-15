@@ -23,13 +23,14 @@
 * [Backups](Creating-backups)
 * [Defining a language](Language-Setup)
 * [Reading with Lute](Reading)
+  * [Key bindings](Keybindings)
   * [Overlapping Terms](Overlapping-Terms)
+  * [The demo tutorial](Tutorial)
 * [Listing terms](Term-Listing)
 * [Parent terms](Parent-Terms)
 * [Bulk mapping parent terms](Bulk-Mapping-Parent-Terms)
 * [Bulk term import](Bulk-Term-Import)
 * [Importing web pages](Importing-Web-Pages)
-* [Key bindings while reading](Keybindings)
 * [Customizing styles](Customizing-Styles)
 
 # Upgrading
