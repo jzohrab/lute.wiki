@@ -9,6 +9,8 @@
   * [Setting up Docker](Setting-up-Docker)
 * [Running Lute without Docker](Getting-started-without-Docker)
   * [Setting up the environment](Installing-dependencies)
+* Getting started on other systems
+  * [Raspberry Pi](Getting-started-raspberry-pi)
 * [Troubleshooting](Troubleshooting-Installation)
 
 # Configuration
