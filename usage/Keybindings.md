@@ -2,6 +2,8 @@
 
 > Note: Before using the keyboard you must set the focus within the frame by clicking once on the frame.
 
+Some of these actions refer to the "current word" - that's either the word you're hovering over, or have clicked.
+
 ## Navigation
 
 | Key         | Action                                                           |
@@ -19,14 +21,15 @@
 
 | Key         | Action                                           |
 |----------------|-----------------------------------------------|
-| `t`             | Translate the sentence of the selected word   |
-| `c`             | Copy the sentence of the currently selected word to the clipboard |
-| `Shift` + `c`   | Copy the paragraph of the currently selected word to the clipboard |
+| `t`             | Translate the sentence of the current word   |
+| `Shift` + `t`   | Translate the paragraph of the current word   |
+| `c`             | Copy the sentence of the current word to the clipboard |
+| `Shift` + `c`   | Copy the paragraph of the current word to the clipboard |
 
 
 ## Updating status
 
-When a term is selected, you can edit its status with a keystroke:
+You can edit the status of the current word with a keystroke:
 
 | Key            | Set status of marked term(s) to        |
 |----------------|----------------------------------------|
