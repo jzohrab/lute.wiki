@@ -40,6 +40,10 @@
 
 * [Upgrading Lute](Upgrading-Lute)
 
+# FAQs
+
+* [The stats calculation](Stats-calculation)
+
 # Troubleshooting
 
 * [500 internal server error](500-Internal-Server-Error)
