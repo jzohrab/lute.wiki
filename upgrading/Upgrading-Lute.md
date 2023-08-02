@@ -2,6 +2,8 @@
 
 To upgrade, get the new Lute release, copy your personal data to a brand new installation folder, rebuild your image if you're using Docker, and then start the new installation.
 
+> If you're using a "v1" version of Lute with MySQL, see [Migration from v1 to v2](Migrating-from-v1-to-v2).
+
 # Details
 
 1. Backup your existing Lute database.  On the Lute Home screen, click "Create backup."

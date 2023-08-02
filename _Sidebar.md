@@ -39,7 +39,6 @@
 # Upgrading
 
 * [Upgrading Lute](Upgrading-Lute)
-* [Migration from v1 to v2](Migrating-from-v1-to-v2)
 
 # Troubleshooting
 

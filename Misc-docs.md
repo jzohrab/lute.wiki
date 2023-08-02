@@ -17,3 +17,5 @@
 * [Troubleshooting](V1-Troubleshooting-Installation)
 * [Upgrading from v1.0.3 or earlier](Upgrading-from-v1.0.3-or-earlier)
 * [DB export and restore](DB-export-and-restore)
+* [Migration from v1 to v2](Migrating-from-v1-to-v2)
+
