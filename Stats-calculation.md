@@ -1,6 +1,10 @@
 In your Book listing, Lute shows the word count for each book, and an estimated percent known for the book.
 
-For example, in my book "El Cuento de la Criada", Lute shows "98929 (93%)" for the text.  If I hover over the percentage, it says "197 unknowns in next 2179 unique terms."
+For example, in my book "Breve Historia del Mundo", Lute shows "92461 (90%)" for the text.  If I hover over the percentage, it says "235 unknowns in next 2445 unique terms":
+
+> 
+<img width="288" alt="image" src="https://github.com/jzohrab/lute/assets/1637133/d95b54a4-cfc5-49b5-a792-911a3f9a5864">
+
 
 To do the calculation, Lute samples the next ~10,000 words or characters in the Book, and determines what words or characters are completely unknown (brand new) to you, taking into account all of your defined single-word and multi-word Terms.
 
