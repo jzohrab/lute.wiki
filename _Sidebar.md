@@ -44,6 +44,10 @@
 
 * [The stats calculation](Stats-calculation)
 
+# Lute's future
+
+* [Project goal](Project-goal)
+
 # Troubleshooting
 
 * [500 internal server error](500-Internal-Server-Error)

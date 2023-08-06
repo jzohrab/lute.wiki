@@ -1,0 +1,54 @@
+The ultimate goal is for Lute, or a successor, to become as ubiquitous and natural for language learning as Anki is.
+
+I believe that a Lute API/data backend could support other language tools.
+
+## My immediate concerns
+
+Lute's a great tool, but I think that some things need to be changed for its long-term growth and stability.
+
+The main two:
+
+- Simplify installation.  For Docker users, it's pretty easy; for non-Docker, and Windows, not so much.  Lute needs PHP, which isn't on most systems, and various PHP solutions (MAMP, WAMP, etc) have their own challenges.
+- Sustainability.  I'm the only person working on Lute, which is a big exposure.  If Lute were written in a more popular/interesting language, it might attract more developer support.
+
+# Changes required
+
+Outside of the usual improvements and feature requests, I think the below areas of work will help Lute move towards the project goal.
+
+In summary, the front and back ends should be split, with the front end written in some Javascript framework (e.g. React) and the back end in Python.  Reasons:
+
+- Python is much more popular than PHP, so it will be easier to find team members
+- A Python project can be released as a .dmg for Mac, and ... something else for other platforms
+- Python has other language tools available, such as spaCy and stanza for language processing
+- Python has built-in support for Sqlite
+- potential for other things, like p2p networking
+- Lute relies on web dictionaries, and the rendering works just fine with html/css/js.  I don't feel that using Python's Qt or Tkinter adds much benefit (I may be wrong about this)
+
+Lute has many tests (unit and browser-level acceptance tests) that should facilitate any code transition.
+
+## Front end/back end proof of concept
+
+The POC will help determine the frameworks, work out release and installation, etc, to work out any development/user issues.  The POC should also ensure that a Docker-based installation still works, for people who prefer that method.
+
+## Split front end and back end - allow for different APIs and clients
+
+Currently, the front end (what the user sees) and the back end (data processing) are slightly coupled together, in that the front end also uses Symfony (twig templates).
+
+Splitting the front end into a separate client, and using the back end just for data processing, would give some benefits:
+
+- clearer separation (... no kidding.)
+- choosing a good front-end framework could simplify finding and onboarding FE devs
+- separate back end API serving JSON allows for different clients: local user Chrome plugins, use of Lute DB as back end for other similar projects (unlikely, but one can dream)
+- separate back end allows for back-end only rewrite to different language
+
+The initial split should continue to use PHP and Symfony for both the front and back ends.
+
+## Implement front end in JS
+
+This can be done piecemeal with the existing Symfony back end.
+
+## Rewrite the back end to Python
+
+This is obviously a big chunk of work. :-)
+
+The back-end rewrite can't be released gradually, due to the nature of the user base.  They've already installed PHP on their systems and set up their environment, I don't feel it's realistic to have them also install Python, and ensure the two systems are communicating correctly.  The code needs to be complete, and the release and deployment method tested on multiple platforms.  Then the upgrade path needs to be documented.
