@@ -24,13 +24,19 @@ In summary, the front and back ends should be split, with the front end written 
 - potential for other things, like p2p networking
 - Lute relies on web dictionaries, and the rendering works just fine with html/css/js.  I don't feel that using Python's Qt or Tkinter adds much benefit (I may be wrong about this)
 
-Lute has many tests (unit and browser-level acceptance tests) that should facilitate any code transition.
+Lute has many tests (unit and browser-level acceptance tests) that should facilitate any code transition.  The browser-level acceptance tests do need to be beefed up in a few areas, as sanity checks.
 
-## Front end/back end proof of concept
+Below are the approximate areas of work, in order.
 
-The POC will help determine the frameworks, work out release and installation, etc, to work out any development/user issues.  The POC should also ensure that a Docker-based installation still works, for people who prefer that method.
+## 1. Front end/back end proof of concept
 
-## Split front end and back end - allow for different APIs and clients
+The POC will help determine the frameworks, work out release and installation, etc, to work out any development/user issues.  The POC only needs to be a toy CRUD app using Sqlite, JS, and Python, and then the release (and install) method should be finalized and tested.
+
+The POC should also ensure that a Docker-based installation still works, for people who prefer that method.
+
+If the POC isn't successful, there's no need to do rewrite the back end.  Other work may still be beneficial.
+
+## 2. Split front end and back end - allow for different APIs and clients
 
 Currently, the front end (what the user sees) and the back end (data processing) are slightly coupled together, in that the front end also uses Symfony (twig templates).
 
@@ -43,11 +49,11 @@ Splitting the front end into a separate client, and using the back end just for 
 
 The initial split should continue to use PHP and Symfony for both the front and back ends.
 
-## Implement front end in JS
+## 3. Implement front end in JS
 
 This can be done piecemeal with the existing Symfony back end.
 
-## Rewrite the back end to Python
+## 4. Rewrite the back end to Python
 
 This is obviously a big chunk of work. :-)
 
