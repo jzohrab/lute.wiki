@@ -50,7 +50,7 @@ Splitting the front end into a separate client, and using the back end just for 
 
 **On the other hand,** the app is still pretty small, and so coupling is fine, and would simplify development.
 
-## 3. Implement front end in JS
+## 3. ~~Implement front end in JS~~ - same as point 2 above, not really necessary.
 
 This can be done piecemeal with the existing Symfony back end.
 
