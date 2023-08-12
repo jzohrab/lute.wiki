@@ -36,18 +36,19 @@ The POC should also ensure that a Docker-based installation still works, for peo
 
 If the POC isn't successful, there's no need to do rewrite the back end.  Other work may still be beneficial.
 
-## 2. Split front end and back end - allow for different APIs and clients
+## 2. ~~Split front end and back end~~ -- EDIT: On second thought, I don't think this is necessary.
+
+> EDIT: after some discussions, I think I've overstressed the importance of this.  Really, the only benefit of splitting is for potentially more hook points via an API but that’s designing for the future and so is a bad idea.  So, having everything be coupled is OK for an initial v3, the main issue is that the back end should be rewritten!
 
 Currently, the front end (what the user sees) and the back end (data processing) are slightly coupled together, in that the front end also uses Symfony (twig templates).
 
-Splitting the front end into a separate client, and using the back end just for data processing, would give some benefits:
+Splitting the front end into a separate client, and using the back end just for data processing, ~~would~~ _could_ give some benefits:
 
-- clearer separation (... no kidding.)
 - choosing a good front-end framework could simplify finding and onboarding FE devs
 - separate back end API serving JSON allows for different clients: local user Chrome plugins, use of Lute DB as back end for other similar projects (unlikely, but one can dream)
 - separate back end allows for back-end only rewrite to different language
 
-The initial split should continue to use PHP and Symfony for both the front and back ends.
+**On the other hand,** the app is still pretty small, and so coupling is fine, and would simplify development.
 
 ## 3. Implement front end in JS
 
