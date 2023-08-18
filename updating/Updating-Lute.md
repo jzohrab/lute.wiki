@@ -1,8 +1,10 @@
 # Summary
 
-To upgrade, get the new Lute release, copy your personal data to a brand new installation folder, rebuild your image if you're using Docker, and then start the new installation.
+Lute is periodically updated with improvements and fixes, and new releases are announced in the "announcements" channel of the [Lute Discord](https://discord.gg/CzFUQP5m8u).
 
-> If you're using a "v1" version of Lute with MySQL, see [Migration from v1 to v2](Migrating-from-v1-to-v2).
+To update, get the new Lute release, copy your personal data to a brand new installation folder, rebuild your image if you're using Docker, and then start the new installation.
+
+> If you're using Lute v1, which uses MySQL, see [Migration from v1 to v2](Migrating-from-v1-to-v2).
 
 # Details
 
@@ -49,7 +51,7 @@ You might need to [stop your current Lute](Starting-and-stopping), if it's runni
 
 9. Delete `lute_release_old`
 
-# Upgrading for developers
+# Updating/upgrading for developers
 
 If you set up Lute via `git clone`, pull the changes as usual (pull, fetch and merge, however you usually do it).
 

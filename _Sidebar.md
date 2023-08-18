@@ -36,9 +36,9 @@
 * [Bulk term import](Bulk-Term-Import)
 * [Importing web pages](Importing-Web-Pages)
 
-# Upgrading
+# Updating
 
-* [Upgrading Lute](Upgrading-Lute)
+* [Updating Lute](Updating-Lute)
 
 # FAQs
 
