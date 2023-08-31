@@ -56,13 +56,9 @@ The page https://www.geeksforgeeks.org/how-to-install-php-in-windows-10/ gives t
 
 ## Sqlite
 
-### Windows
+The official site: https://www.sqlite.org/download.html
 
-See https://www.kiltandcode.com/2021/01/21/how-to-install-and-use-sqlite-on-windows/
-
-### Mac
-
-Sqlite comes pre-installed on mac.
+https://www.sqlitetutorial.net/download-install-sqlite/ also has installation notes, but refers you to the above link.
 
 ## MeCab
 
