@@ -9,4 +9,4 @@ As good as Lute is, it might not be for you.  Below are some things that may lea
 | Flashcards/testing | Lute is designed for reading only, there is no testing. |
 | Automated or bulk translation | Lute isn't designed to automatically create bidirectional readers, or to auto-create translations.  You can use Lute's [Term import](https://github.com/jzohrab/lute/wiki/Bulk-Term-Import) feature, along with something like Google Sheets, to imitate that. |
 
-There are other smaller features that Lute doesn't have yet (see [the backlog)[./Backlog]), but the above are the biggest ones that may be dealbreakers for you.
+There are other smaller features that Lute doesn't have yet (see [the backlog](Backlog)), but the above are the biggest ones that may be dealbreakers for you.
