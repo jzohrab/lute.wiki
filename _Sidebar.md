@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/jzohrab/lute/wiki)
 * [Lute alternatives](Lute-alternatives)
+* [When not to use Lute](When-not-to-use-Lute)
 
 # Getting Started
 
@@ -47,6 +48,7 @@
 # Lute's future
 
 * [Project goal](Project-goal)
+* [Feature and Dev Backlog](Backlog)
 
 # Troubleshooting
 
