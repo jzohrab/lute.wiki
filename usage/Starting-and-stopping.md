@@ -3,13 +3,9 @@ Use the following commands in Terminal/Shell/whatever command line:
 # Using Docker
 
 ```
-$ cd /path/to/your/Lute
-
-# Build the image/environment:
-$ docker compose build
-
-# Run it
-$ docker compose up -d
+cd /path/to/your/Lute
+docker compose build
+docker compose up -d
 ```
 
 In your web browser, open http://localhost:8000
@@ -17,8 +13,8 @@ In your web browser, open http://localhost:8000
 When you're done using it:
 
 ```
-$ cd /path/to/your/Lute
-$ docker compose stop
+cd /path/to/your/Lute
+docker compose stop
 ```
 
 The Windows command line _will_ work for this, provided you have installed Docker Desktop, but it is **considerably** slower than either the Linux command line or Windows Subsystem for Linux (WSL).
@@ -26,12 +22,12 @@ The Windows command line _will_ work for this, provided you have installed Docke
 # Not using Docker
 
 ```
-$ cd /path/to/your/Lute
-$ cd public
-
-$ # start the PHP built-in web server
-$ php -S localhost:9999
+cd /path/to/your/Lute
+cd public
+php -S localhost:9999
 ```
+
+Note you *have to cd to the public folder!!!*
 
 In your web browser, open http://localhost:9999
 
