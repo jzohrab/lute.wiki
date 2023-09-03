@@ -13,9 +13,9 @@ The easiest way to get started using Lute is with Docker.  See [Setting up Docke
 Now you can build and run your Docker container using the existing `docker-compose.yml`.  From the command line:
 
 ```
-$ cd /path/to/lute_release
-$ docker compose build
-$ docker compose up -d
+cd /path/to/lute_release
+docker compose build
+docker compose up -d
 ```
 
 In your web browser, open http://localhost:8000.  You should see the Lute home screen, with some sample stories.  Click around, check it out.  Then, I recommend you work through the Tutorial in your Lute, it provides an overview of Lute's main features.
