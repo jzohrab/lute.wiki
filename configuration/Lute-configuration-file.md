@@ -1,6 +1,6 @@
-Your environment is configured in the `.env` file in the project root directory, using your favorite text editor (vim, Notepad, emacs, etc).
+Your environment is configured in the `.env` file in the project root directory, using your favorite text editor (Notepad for Windows, TextEdit for Mac, vim, emacs, etc).
 
-> The `.env` file may be hidden in your file browser (Windows Explorer, or Mac Finder), depending on your system settings!
+> NOTE: depending on your system, the ".env" files may be hidden, but they're there!  You can show hidden files on your system in different ways: on a Mac, you can hit `Command` + `Shift` + `.`, on Windows [play with Windows Explorer settings](https://support.microsoft.com/en-us/windows/view-hidden-files-and-folders-in-windows-97fbc472-c603-9d90-91d0-1166d1d9f4b5).  _Holy smokes computers are annoying sometimes._
 
 You can change the `.env` file, provided you adhere to the config file format (see below for notes).  _Most_ settings in these templates should be fine as defaults.  If the `.env` file says "Don't change this", then ... **please don't.** :-D
 
