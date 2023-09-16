@@ -44,6 +44,7 @@
 # FAQs
 
 * [The stats calculation](Stats-calculation)
+* [Why can't I change a Term?](Terms-cannot-be-changed-once-created)
 
 # Lute's future
 
