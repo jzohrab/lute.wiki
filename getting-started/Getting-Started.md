@@ -8,14 +8,16 @@ The easiest way to get started using Lute is with Docker.  See [Setting up Docke
 
 > NOTE: depending on your system, the ".env" files may be hidden, but they're there!  You can show hidden files on your system in different ways: on a Mac, you can hit `Command` + `Shift` + `.`, on Windows [play with Windows Explorer settings](https://support.microsoft.com/en-us/windows/view-hidden-files-and-folders-in-windows-97fbc472-c603-9d90-91d0-1166d1d9f4b5).  _Holy smokes computers are annoying sometimes._
 
-4. Open the ".env" file, and replace the XXX on the "BACKUP_HOST_DIR=XXX" with your "lute_backup" folder (e.g., `BACKUP_HOST_DIR=~/Dropbox/LuteBackup` for Mac, or `BACKUP_HOST_DIR=C:\Users\YOURUSERNAME\Desktop\lute_backup` for Windows)
+4. Open the ".env" file with any text editor, and replace the XXX on the "BACKUP_HOST_DIR=XXX" with your "lute_backup" folder (e.g., `BACKUP_HOST_DIR=~/Dropbox/LuteBackup` for Mac, or `BACKUP_HOST_DIR=C:\Users\YOURUSERNAME\Desktop\lute_backup` for Windows).  Then close the file and save your changes.
+
+> Windows users can open and edit the ".env" file with Notepad. Mac can use TextEdit.  Hardcore geeks can use emacs, vim, or sed ... or whatever they want, really.
 
 Now you can build and run your Docker container using the existing `docker-compose.yml`.  From the command line:
 
 ```
-$ cd /path/to/lute_release
-$ docker compose build
-$ docker compose up -d
+cd /path/to/lute_release
+docker compose build
+docker compose up -d
 ```
 
 In your web browser, open http://localhost:8000.  You should see the Lute home screen, with some sample stories.  Click around, check it out.  Then, I recommend you work through the Tutorial in your Lute, it provides an overview of Lute's main features.
