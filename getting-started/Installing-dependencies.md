@@ -10,23 +10,13 @@ Steps for installing these components are given below.
 
 - [Components](#components)
   * [PHP](#php)
-    + [Windows](#windows)
-    + [Mac](#mac)
   * [Sqlite](#sqlite)
-    + [Windows](#windows-1)
-    + [Mac](#mac-1)
-  * [MeCab](#mecab)
-    + [Mac](#mac-2)
-    + [Windows](#windows-2)
-    + [Linux](#linux)
-    + [Testing your MeCab installation](#testing-your-mecab-installation)
+  * [MeCab](#mecab) - Japanese learners only
 - [Extra dependencies (appears to vary by platform)](#extra-dependencies-appears-to-vary-by-platform)
   * [Ubuntu 22.04.2(LTS)](#ubuntu-22042-lts)
-  * [Windows](#windows-3)
+  * [Windows](#windows-2)
 - [Verifying components](#verifying-components)
 - [Other options are possible](#other-options-are-possible)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # Components
 
@@ -60,7 +50,7 @@ The official site: https://www.sqlite.org/download.html
 
 https://www.sqlitetutorial.net/download-install-sqlite/ also has installation notes, but refers you to the above link.
 
-## MeCab
+## MeCab - Japanese learners only
 
 Lute users who are studying Japanese will need to install MeCab and an appropriate dictionary for parsing Japanese text.  If MeCab is not installed or not on your PATH, you will not be able to parse Japanese texts.
 
@@ -129,7 +119,7 @@ $ sqlite3 --version
 $ mecab --version  # if installed
 ```
 
-If either of these say anything like "command not found", it's not installed correctly.
+If any of these say anything like "command not found", it's not installed correctly.
 
 
 # Other options are possible
