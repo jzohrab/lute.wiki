@@ -45,6 +45,7 @@
 
 * [The stats calculation](Stats-calculation)
 * [Why can't I change a Term?](Terms-cannot-be-changed-once-created)
+* [Where are my new Term's sentences?](Sentences-only-shown-when-page-is-read.md)
 
 # Lute's future
 
