@@ -1,6 +1,8 @@
 Lute shows sentences for a Term and its siblings when you click the Sentences link on the Term form, but it only includes sentences for pages marked as "read".  Pages are marked as "read" when you click on any of the links at the bottom of the reading page:
 
-pic here
+> 
+<img width="527" alt="image" src="https://github.com/jzohrab/lute/assets/1637133/4f809a53-a909-4aea-925a-7d21d2b7c142">
+
 
 Lute only includes sentences from pages marked "read" for a few reasons:
 
