@@ -10,6 +10,9 @@
   * [Setting up Docker](Setting-up-Docker)
 * [Running Lute without Docker](Getting-started-without-Docker)
   * [Setting up the environment](Installing-dependencies)
+    * [Sqlite](Install-Sqlite)
+    * [PHP](Install-PHP)
+    * [MeCab](Install-Mecab)
 * Getting started on other systems
   * [Raspberry Pi](Getting-started-raspberry-pi)
   * [MAMP on a Mac](Getting-started-mac-mamp)
