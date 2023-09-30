@@ -9,8 +9,8 @@ To run Lute, you need at least the following:
 Steps for installing these components are given below.
 
 - [Components](#components)
-  * [PHP](#php)
   * [Sqlite](#sqlite)
+  * [PHP](#php)
   * [MeCab](#mecab) - Japanese learners only
 - [Extra dependencies (appears to vary by platform)](#extra-dependencies-appears-to-vary-by-platform)
   * [Ubuntu 22.04.2(LTS)](#ubuntu-22042-lts)
@@ -19,6 +19,12 @@ Steps for installing these components are given below.
 - [Other options are possible](#other-options-are-possible)
 
 # Components
+
+## Sqlite
+
+The official site: https://www.sqlite.org/download.html
+
+https://www.sqlitetutorial.net/download-install-sqlite/ also has installation notes, but refers you to the above link.
 
 ## PHP
 
@@ -43,12 +49,6 @@ The page https://www.geeksforgeeks.org/how-to-install-php-in-windows-10/ gives t
 
 * install homebrew, by following the instructions at [brew.sh](https://brew.sh/)
 * On Terminal, run: `brew install php`
-
-## Sqlite
-
-The official site: https://www.sqlite.org/download.html
-
-https://www.sqlitetutorial.net/download-install-sqlite/ also has installation notes, but refers you to the above link.
 
 ## MeCab - Japanese learners only
 
