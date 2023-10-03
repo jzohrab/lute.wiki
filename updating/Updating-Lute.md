@@ -47,6 +47,23 @@ It should look like this:
 
 You might need to [stop your current Lute](Starting-and-stopping), if it's running.  Then build the new Lute image.  In your new `lute_release` folder, run `docker compose build` to update your image.
 
+After that, you should check that your image has updated: run `docker image ls` and check the age of the image!  It should say something like "lute_release-lute   latest    057ccdd61acd   **About a minute ago**   1.15GB"
+
+Some users have had problems with images not updating on build.  You can forcefully remove _everything_ from your system and rebuild from scratch using:
+
+```
+# Stop all running containers
+docker stop $(docker ps -a -q)
+
+# Delete all containers
+docker rm $(docker ps -a -q)
+
+# Remove all images
+docker rmi $(docker images -q)
+```
+
+Then `docker compose build` should build everything from scratch.
+
 8. [Start](Starting-and-stopping) your new installation, and **verify that everything is OK!**
 
 9. Delete `lute_release_old`
