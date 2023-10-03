@@ -12,7 +12,7 @@ The easiest way to get started using Lute is with Docker.  See [Setting up Docke
 
 > Windows users can open and edit the ".env" file with Notepad. Mac can use TextEdit.  Hardcore geeks can use emacs, vim, or sed ... or whatever they want, really.
 
-Now you can build and run your Docker container using the existing `docker-compose.yml`.  From the command line:
+Now you can build and run your Docker image, and start the container, using the existing `docker-compose.yml`.  From the command line:
 
 ```
 cd /path/to/lute_release
@@ -25,3 +25,20 @@ In your web browser, open http://localhost:8000.  You should see the Lute home s
 > When you're ready to really start using Lute, you may want to set the various `BACKUP_` settings in the `.env` file in your "lute_release" directory, and re-start the container for these changes to take effect.
 
 Cheers and best wishes!  Hopefully we'll see you on the [Lute Discord](https://discord.gg/CzFUQP5m8u).
+
+## Forcing a complete rebuild
+
+Once you've built your image and container using `docker compose build`, `docker compose up`, they get reused.  You _shouldn't_ need to rebuild (unless you're [updating Lute](Updating-Lute)), but just in case, here's how to do it (from the command line):
+
+```
+# Stop all running containers
+docker stop $(docker ps -a -q)
+
+# Delete all containers
+docker rm $(docker ps -a -q)
+
+# Remove all images
+docker rmi $(docker images -q)
+```
+
+Then `docker compose build` should build everything from scratch.
