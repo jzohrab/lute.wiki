@@ -3,7 +3,7 @@ As described in [Configuration/Backup](Backup), Lute can do simple backups of th
 There are two kinds of backups, "manual" and "automatic".  Both are placed in the folder you specify in your `.env` file.
 
 * Manual backups are created when you click "create backup" from the Home page.  All of these are kept.
-* Automatic backups are created every day by Lute, if you enable them.  Lute only stores a limited number of automatic backups, as specified in your `.env` file.
+* Automatic backups are created every day by Lute, if you enable them, **but only from the home screen** (see below).  Lute only stores a limited number of automatic backups, as specified in your `.env` file.
 
 Here's an example on my system:
 
@@ -23,3 +23,9 @@ userimages_backup/
 * I only have 5 "automatic" backups
 * I have as many `manual_` backups as I need/want
 * There is only one `userimages_backup/` folder, ever.
+
+## Automatic backups only run from the Home screen
+
+If you just leave Lute running all the time, and have it opened to a book that you're reading, Lute's automatic backup process **doesn't start**.
+
+Lute only runs the daily automated backups from the Home screen -- so, periodically, head on to Lute Home, and wait for that to complete.

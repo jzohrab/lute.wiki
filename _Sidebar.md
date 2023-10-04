@@ -29,6 +29,7 @@
 
 * [Starting and stopping Lute](Starting-and-stopping)
 * [Backups](Creating-backups)
+  * [Restoring a backup](Restoring-a-backup)
 * [Defining a language](Language-Setup)
 * [Reading with Lute](Reading)
   * [Key bindings](Keybindings)
