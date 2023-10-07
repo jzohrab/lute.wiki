@@ -13,6 +13,8 @@ In the example below, you've already defined the term "have", and you're now cre
 
 # Defining a term and a new parent
 
+> Note the UI has changed slightly since this was written, but the idea is still the same.
+
 In the example below, you're defining the term "dogs", and creating the parent term "dog" at the same time ("dog" wasn't defined previously):
 
 > ![image](https://user-images.githubusercontent.com/1637133/229640878-92306b06-5121-42e0-bf3e-924ef3a2df42.png)
@@ -33,6 +35,20 @@ Note that the new parent term ("dog") gets the exact same information as the new
 | dog | > ![image](https://user-images.githubusercontent.com/1637133/229641457-426a3d65-efe1-42dd-83d7-eac42689b66c.png) |
 
 While this might feel counter-intuitive, I've found that it provides the fastest input and term definition for Lute as I'm reading.  If I need, I can go back to the parent term later and clean things up.
+
+# Click a Parent tag to edit the parent Term
+
+When you click on a Term with parents, the parent tags are clickable, so you can quickly move to the parent Term.
+
+For example, I've clicked on the term "existing" to show its form:
+
+> <img width="600" alt="image" src="https://github.com/jzohrab/lute/assets/1637133/e06db240-0ac1-40d4-9160-d79b909bf95c">
+
+If I click on the parent tag "exist", the form moves to that Term:
+
+> <img width="754" alt="image" src="https://github.com/jzohrab/lute/assets/1637133/07fb9721-0ae6-4c03-8a5b-bfc5e0d0188a">
+
+I can then edit and save that parent term normally.
 
 # Multiple parents
 
