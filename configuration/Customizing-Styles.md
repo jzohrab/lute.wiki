@@ -22,6 +22,18 @@ With those rather ugly styles, some text might look like this:
 
 > <img width="194" alt="image" src="https://github.com/jzohrab/lute/assets/1637133/8b088df2-35fd-486c-8694-8bd580afe974">
 
+It's also possible to get a bit more fancy with CSS.  For example, you might want to _remove_ all background colors, except when you hover over a term:
+
+```
+ span[class*="status"] { background-color: transparent; }
+ span.status0 { background-color: #D5FFFF; }
+ span.status1:hover { background-color: #F5B8A9; }
+ span.status2:hover { background-color: #F5B8A9; }
+ span.status3:hover { background-color: #F5E1A9; }
+ span.status4:hover { background-color: #F5E1A9; }
+ span.status5:hover { background-color: #DDFFDD; }
+```
+
 Notes:
 
 * The file `custom_styles.css` **must be valid CSS**, as it is picked up verbatim and inserted into the HTML.
