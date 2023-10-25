@@ -16,6 +16,7 @@
 * Getting started on other systems
   * [Raspberry Pi](Getting-started-raspberry-pi)
   * [MAMP on a Mac](Getting-started-mac-mamp)
+  * [Podman](Getting-started-with-podman)
 * [Troubleshooting](Troubleshooting-Installation)
 
 # Configuration
