@@ -21,7 +21,7 @@ and set the environment variables so that the MAMP server can find your Mecab in
 $ brew install mecab
 $ brew install mecab-ipadic
 $ printf 'export PATH="/usr/local/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"' >> /Applications/MAMP/Library/bin/envvars
-``
+```
 
 7. Start the server.  In MAMP, hit the “switch button” on the top right side (it will turn green when it’s started).  Then, press the little “airplane button” next to it (that will open the WebStart page in your browser).  And, when that opens, select “My Website” at the top of the page ... and you should now be on the LUTE main page within your browser!
 
