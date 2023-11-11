@@ -13,3 +13,5 @@ multiline quote
 like this.
 
 And done.
+
+<div style="background-color: yellow">Hello</div>
