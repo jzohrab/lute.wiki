@@ -15,4 +15,4 @@ like this.
 And done.
 
 <div style="background-color: yellow">Hello</div>
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Ambox_warning_pn.svg" width="100">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Ambox_warning_pn.svg" width="20">
