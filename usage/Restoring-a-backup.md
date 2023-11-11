@@ -1,3 +1,11 @@
+---
+
+**This documentation is deprecated/obsolete.**
+Lute v2 has been replaced by Lute v3, a full Python rewrite.  Please see the [Lute v3 manual](https://jzohrab.github.io/lute-manual/intro.html) which includes notes on installation.  If you have Lute v2, you can easily [migrate to v3](https://jzohrab.github.io/lute-manual/v2-to-v3.html). _Thank you!_
+
+---
+
+
 As you use Lute more and more, you're building up a ton of valuable data!  It would *really suck* to lose that.
 
 I'm hoping that you have [configured backups](Backup) in your `.env` file, and that you are periodically [backing up](Creating-backups).  If you're not using Lute's built-in backup methods, **please take time to set up some kind of backup.**  All you need to do is copy your `data` file to some location and zip it -- that will back up your database and images.

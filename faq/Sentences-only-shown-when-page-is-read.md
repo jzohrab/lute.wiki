@@ -1,3 +1,11 @@
+---
+
+**This documentation is deprecated/obsolete.**
+Lute v2 has been replaced by Lute v3, a full Python rewrite.  Please see the [Lute v3 manual](https://jzohrab.github.io/lute-manual/intro.html) which includes notes on installation.  If you have Lute v2, you can easily [migrate to v3](https://jzohrab.github.io/lute-manual/v2-to-v3.html). _Thank you!_
+
+---
+
+
 Lute shows sentences for a Term and its siblings when you click the Sentences link on the Term form, but it only includes sentences for pages marked as "read".  Pages are marked as "read" when you click on any of the links at the bottom of the reading page:
 
 > <img width="527" alt="image" src="https://github.com/jzohrab/lute/assets/1637133/4f809a53-a909-4aea-925a-7d21d2b7c142">

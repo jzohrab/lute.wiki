@@ -1,3 +1,11 @@
+---
+
+**This documentation is deprecated/obsolete.**
+Lute v2 has been replaced by Lute v3, a full Python rewrite.  Please see the [Lute v3 manual](https://jzohrab.github.io/lute-manual/intro.html) which includes notes on installation.  If you have Lute v2, you can easily [migrate to v3](https://jzohrab.github.io/lute-manual/v2-to-v3.html). _Thank you!_
+
+---
+
+
 Lute doesn't have any security or user authentication, because during development I figured that users would be running it from a private folder on their personal machines.  For some people, that might not be good enough, so you can make a small change to your config to add basic auth.
 
 # Add security

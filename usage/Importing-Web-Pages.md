@@ -1,3 +1,11 @@
+---
+
+**This documentation is deprecated/obsolete.**
+Lute v2 has been replaced by Lute v3, a full Python rewrite.  Please see the [Lute v3 manual](https://jzohrab.github.io/lute-manual/intro.html) which includes notes on installation.  If you have Lute v2, you can easily [migrate to v3](https://jzohrab.github.io/lute-manual/v2-to-v3.html). _Thank you!_
+
+---
+
+
 From Home > Import web page, you can quickly import a new text to read in your target language.
 
 For example, a good source for Spanish news is bbc.com/mundo.  If you find a story that's interesting:

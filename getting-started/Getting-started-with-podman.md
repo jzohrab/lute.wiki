@@ -1,3 +1,11 @@
+---
+
+**This documentation is deprecated/obsolete.**
+Lute v2 has been replaced by Lute v3, a full Python rewrite.  Please see the [Lute v3 manual](https://jzohrab.github.io/lute-manual/intro.html) which includes notes on installation.  If you have Lute v2, you can easily [migrate to v3](https://jzohrab.github.io/lute-manual/v2-to-v3.html). _Thank you!_
+
+---
+
+
 Podman (https://podman.io/) is an open source alternative for Docker.  It is apparently lighter than Docker, but it doesn't yet have as full a community.
 
 `podman compose` doesn't have the full feature parity with `docker compose` (specifically around .env files, per [issue 80 in the Lute repo](https://github.com/jzohrab/lute/issues/80)), so you'll need to edit the `docker-compose.yml` file for it to work:

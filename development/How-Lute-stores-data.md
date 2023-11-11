@@ -1,3 +1,11 @@
+---
+
+**This documentation is deprecated/obsolete.**
+Lute v2 has been replaced by Lute v3, a full Python rewrite.  Please see the [Lute v3 manual](https://jzohrab.github.io/lute-manual/intro.html) which includes notes on installation.  If you have Lute v2, you can easily [migrate to v3](https://jzohrab.github.io/lute-manual/v2-to-v3.html). _Thank you!_
+
+---
+
+
 Lute stores Terms (in the `words` table) and sentences (in `sentences`) as *zero-width-space-joined strings*, where the zero-width-space character joins text "tokens".
 
 E.g, with `[ZWS]` denoting the zero-width space character, the Term "hello there" is stored as `hello[ZWS] [ZWS]there`, and the sentence "she said hello there." is stored as `[ZWS]she[ZWS] [ZWS]said[ZWS] [ZWS]hello[ZWS] [ZWS]there[ZWS].[ZWS]`.  Using the zero-width space to mark the word borders (token borders) vastly simplifies data processing.

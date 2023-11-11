@@ -1,3 +1,11 @@
+---
+
+**This documentation is deprecated/obsolete.**
+Lute v2 has been replaced by Lute v3, a full Python rewrite.  Please see the [Lute v3 manual](https://jzohrab.github.io/lute-manual/intro.html) which includes notes on installation.  If you have Lute v2, you can easily [migrate to v3](https://jzohrab.github.io/lute-manual/v2-to-v3.html). _Thank you!_
+
+---
+
+
 _The content of this document was stolen with permission from Discord -- thanks @quopquaoi! He also made a [YouTube video](https://youtu.be/oAgexANbU0Q) demonstrating these steps._
 
 If you have a Mac, you can run Lute within MAMP.  Apparently, MAMP also works with Windows, though I haven't tried it.  From the site: "MAMP is a free, local server environment that can be installed under macOS and Windows with just a few clicks."
