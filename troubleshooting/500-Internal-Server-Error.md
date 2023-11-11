@@ -8,12 +8,5 @@ This can be cleared by opening up a Terminal window in your Lute root folder, an
 php composer.phar dev:nukecache
 ```
 
-> Testing a
-multiline quote
-like this.
-
-And done.
-
-<div style="background-color: yellow">Hello</div>
 
 # <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Ambox_warning_pn.svg" width="40"> This is deprecated.
